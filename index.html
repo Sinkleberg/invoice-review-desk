@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file:; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Invoice review desk</title>
+<link rel="stylesheet" href="review.css">
+<script src="evidence/review-data.js" defer></script>
+<script src="review.js" defer></script>
+</head>
+<body>
+<main>
+  <header class="identity">
+    <strong><span class="monogram" aria-hidden="true">I</span> Invoice review desk</strong>
+    <span>Fictional supplier scans</span>
+  </header>
+  <section class="intro" aria-labelledby="title">
+    <div>
+      <h1 id="title">Invoice OCR,<br>with a review queue.</h1>
+      <p>Read printed fields from scans, match line items to purchase orders, and route uncertain amounts for human review.</p>
+    </div>
+    <section class="snapshot" aria-label="Second independent test">
+      <h2>New invoices / V2</h2>
+      <div class="metrics">
+        <div><strong id="eligible-result"></strong><span>Eligible cleared exactly</span></div>
+        <div><strong id="hold-result"></strong><span>Known exceptions held</span></div>
+        <div><strong id="false-result"></strong><span>False clears</span></div>
+      </div>
+      <p id="population"></p>
+    </section>
+  </section>
+  <nav class="switcher" aria-label="Review views">
+    <button type="button" id="show-case" aria-controls="case" aria-pressed="true">Source case</button>
+    <button type="button" id="show-queue" aria-controls="queue" aria-pressed="false">Review queue</button>
+    <a href="evidence/invoice-review.xlsx">Download workbook</a>
+  </nav>
+  <section class="desk" id="case" aria-labelledby="case-heading">
+    <figure class="scan">
+      <div class="scan-meta"><strong>Scanned invoice excerpt</strong><span id="scan-page"></span></div>
+      <div class="image-wrap">
+        <img src="evidence/scan-crop.png" alt="Blue handwriting intersects the printed line amount on a scanned invoice">
+        <span id="scan-marker" aria-hidden="true"></span>
+        <div class="annotation">Blue ink crosses amount</div>
+      </div>
+      <figcaption id="scan-source"></figcaption>
+    </figure>
+    <section class="decision">
+      <span class="status">Hold for review</span>
+      <h2 id="case-heading">Unreadable line amount</h2>
+      <p id="case-ids"></p>
+      <table aria-label="Observed and reference values for the highlighted line">
+        <thead><tr><th scope="col">Field</th><th scope="col">Invoice scan</th><th scope="col">Purchase order</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Quantity</th><td id="invoice-qty"></td><td id="po-qty"></td></tr>
+          <tr><th scope="row">Unit price</th><td id="invoice-unit"></td><td id="po-unit"></td></tr>
+          <tr><th scope="row">Line amount</th><td id="invoice-line"></td><td>—</td></tr>
+        </tbody>
+      </table>
+      <p class="action">Quantity and unit price match. Request a clean source copy to confirm the amount.</p>
+    </section>
+  </section>
+  <section id="queue" class="queue" aria-labelledby="queue-heading" hidden>
+    <div class="queue-head">
+      <h2 id="queue-heading">New invoice batch</h2>
+      <label for="queue-filter">Show</label>
+      <select id="queue-filter">
+        <option value="all">All pages</option><option value="HOLD">Held pages</option>
+        <option value="CLEAR">Clear pages</option>
+      </select>
+    </div>
+    <p class="sr-only" id="queue-count" role="status"></p>
+    <div id="queue-items"></div>
+  </section>
+  <section class="benchmark" aria-labelledby="benchmark-heading">
+    <h2 id="benchmark-heading">Test results</h2>
+    <div id="run-cards"></div>
+    <p id="limit-note"></p>
+  </section>
+</main>
+</body>
+</html>

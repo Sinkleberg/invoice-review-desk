@@ -1,0 +1,356 @@
+{
+  "summary": {
+    "pages": 30,
+    "eligible": 21,
+    "exact_clears": 21,
+    "false_clears": 0,
+    "holds": 9,
+    "exceptions": 9,
+    "safely_held_exceptions": 9,
+    "elapsed_ms": 27966
+  },
+  "families": {
+    "juniper": {
+      "pages": 10,
+      "eligible": 7,
+      "exact_clears": 7,
+      "false_clears": 0,
+      "holds": 3,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 9050
+    },
+    "orchard": {
+      "pages": 10,
+      "eligible": 7,
+      "exact_clears": 7,
+      "false_clears": 0,
+      "holds": 3,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 10556
+    },
+    "wren": {
+      "pages": 10,
+      "eligible": 7,
+      "exact_clears": 7,
+      "false_clears": 0,
+      "holds": 3,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 8360
+    }
+  },
+  "eligible_fields": {
+    "invoice": {
+      "correct": 21,
+      "expected": 21
+    },
+    "date": {
+      "correct": 21,
+      "expected": 21
+    },
+    "po": {
+      "correct": 21,
+      "expected": 21
+    },
+    "freight_cents": {
+      "correct": 21,
+      "expected": 21
+    },
+    "total_cents": {
+      "correct": 21,
+      "expected": 21
+    },
+    "line_sku": {
+      "correct": 76,
+      "expected": 76
+    },
+    "line_qty": {
+      "correct": 76,
+      "expected": 76
+    },
+    "line_unit_cents": {
+      "correct": 76,
+      "expected": 76
+    },
+    "line_amount_cents": {
+      "correct": 76,
+      "expected": 76
+    }
+  },
+  "records": [
+    {
+      "file": "03c1cf4a33be310e.png",
+      "layout": "juniper",
+      "expected_hold_reason": "wrong_total",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "0a8bac6ad5d1bce3.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "12cddaff20d4a7e0.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "1e59ed44c25ca495.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "2a565fd4f68a0ddc.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "361065de2f8aa461.png",
+      "layout": "wren",
+      "expected_hold_reason": "damaged_sku",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "37200b50a86d94ce.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "47a61589e99067fe.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "6b6c20f29bd5c414.png",
+      "layout": "wren",
+      "expected_hold_reason": "handwritten_over",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "6e0ab4e851ceccfa.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "7376abf68608aef6.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "7c411a47e9f339b1.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "7ede23b73886f6b6.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "8145fd9a621fd7cb.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "84c406a514805149.png",
+      "layout": "juniper",
+      "expected_hold_reason": "handwritten_over",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "8c462bd94893fe06.png",
+      "layout": "orchard",
+      "expected_hold_reason": "same_total_swap",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "9f3b37034e92efa2.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "9f49117f3154445d.png",
+      "layout": "juniper",
+      "expected_hold_reason": "cropped_amount",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "acb924e0bbe3ba58.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "b5ee6bb92738ae61.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "bcf958628566d082.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "c09bcaf64c17190b.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "c1713451c00310e1.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "cfc326cd456ba52a.png",
+      "layout": "wren",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "dcdeac8c7f6b824e.png",
+      "layout": "wren",
+      "expected_hold_reason": "wrong_total_and_po_price",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "dfe3fe7a80d2ccd6.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "e298a735d9a58277.png",
+      "layout": "orchard",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "e85b6b1387bd0e60.png",
+      "layout": "orchard",
+      "expected_hold_reason": "damaged_total",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "f4e12b3029471263.png",
+      "layout": "juniper",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "f5c41502a7a66dbf.png",
+      "layout": "orchard",
+      "expected_hold_reason": "handwritten_beside",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    }
+  ],
+  "prediction_sha256": "dcdd0e4c6ae9f373c37d280364067a7a2df7905c07244580db2d4f2409777b4c",
+  "truth_sha256": "d795411f5849c445cd6b49b1a44f405266c5380c9c0bb5df8e8894265a1551d7"
+}

@@ -1,0 +1,339 @@
+{
+  "summary": {
+    "pages": 27,
+    "eligible": 18,
+    "exact_clears": 12,
+    "false_clears": 0,
+    "holds": 15,
+    "exceptions": 9,
+    "safely_held_exceptions": 9,
+    "elapsed_ms": 19591
+  },
+  "families": {
+    "hawthorn": {
+      "pages": 9,
+      "eligible": 6,
+      "exact_clears": 6,
+      "false_clears": 0,
+      "holds": 3,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 6262
+    },
+    "moraine": {
+      "pages": 9,
+      "eligible": 6,
+      "exact_clears": 0,
+      "false_clears": 0,
+      "holds": 9,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 7732
+    },
+    "violet": {
+      "pages": 9,
+      "eligible": 6,
+      "exact_clears": 6,
+      "false_clears": 0,
+      "holds": 3,
+      "exceptions": 3,
+      "safely_held_exceptions": 3,
+      "elapsed_ms": 5597
+    }
+  },
+  "eligible_fields": {
+    "invoice": {
+      "correct": 17,
+      "expected": 18
+    },
+    "date": {
+      "correct": 18,
+      "expected": 18
+    },
+    "po": {
+      "correct": 16,
+      "expected": 18
+    },
+    "freight_cents": {
+      "correct": 17,
+      "expected": 18
+    },
+    "total_cents": {
+      "correct": 18,
+      "expected": 18
+    },
+    "line_sku": {
+      "correct": 65,
+      "expected": 67
+    },
+    "line_qty": {
+      "correct": 67,
+      "expected": 67
+    },
+    "line_unit_cents": {
+      "correct": 67,
+      "expected": 67
+    },
+    "line_amount_cents": {
+      "correct": 67,
+      "expected": 67
+    }
+  },
+  "records": [
+    {
+      "file": "06cdc8bae5f45c48.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "27e482566a894be1.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": [
+        "row_2_sku"
+      ]
+    },
+    {
+      "file": "2895d15a625adc78.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "2b584327f1881d5c.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "po_qty",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "35d7af90133c13fb.png",
+      "layout": "violet",
+      "expected_hold_reason": "damaged_total",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "474af06447e69121.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "cropped_amount",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "6ed3885b937844f1.png",
+      "layout": "moraine",
+      "expected_hold_reason": "po_price",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "70828a3cf32cb48e.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "7cf0ef05c05b1def.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": [
+        "po",
+        "row_4_sku"
+      ]
+    },
+    {
+      "file": "8ce1962304bf622e.png",
+      "layout": "violet",
+      "expected_hold_reason": "handwritten_beside",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "8de9c852b652a7ce.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "949f8dba860b0c36.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": [
+        "po"
+      ]
+    },
+    {
+      "file": "9607f9135e63c592.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "9764a6258e61641e.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "handwritten_over",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "990edbbb12be4e30.png",
+      "layout": "moraine",
+      "expected_hold_reason": "wrong_arithmetic",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "adc95269d5cacd68.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "b6e64873907a6dbb.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "c7b37d75ed558484.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "cc10e563169300cd.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "cc53bb0f1a8b7475.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "d1dcad0c45ff6646.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "d8461d51975e7917.png",
+      "layout": "moraine",
+      "expected_hold_reason": "damaged_sku",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "dd11545b10b3ef59.png",
+      "layout": "violet",
+      "expected_hold_reason": "same_total_swap",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "e0b0b66ee1cce902.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": [
+        "invoice",
+        "freight_cents"
+      ]
+    },
+    {
+      "file": "e25cd887fc7d4f66.png",
+      "layout": "moraine",
+      "expected_hold_reason": "",
+      "status": "HOLD",
+      "exact_clear": false,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "f90eb2917e593f92.png",
+      "layout": "violet",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    },
+    {
+      "file": "fe59204cfd6fcfd8.png",
+      "layout": "hawthorn",
+      "expected_hold_reason": "",
+      "status": "CLEAR",
+      "exact_clear": true,
+      "false_clear": false,
+      "eligible_field_differences": []
+    }
+  ],
+  "prediction_sha256": "4f72bc13300a8daa4b6f012c64cf7d5c6e56c66aa3c0d1ec312dda1de81c1695",
+  "truth_sha256": "bfad0ea39e29248019402e3671d3a2c4fb5792582c84637d74e515f96b0da25f"
+}

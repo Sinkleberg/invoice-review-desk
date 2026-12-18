@@ -1,0 +1,7426 @@
+{
+  "schema": "invoice-review-desk-v1",
+  "engine": "tesseract v5.5.0.20241111",
+  "source_sha256": {
+    "extract.py": "9bc6508c970b552dd0ab6f3c3b314eff2781ddf1d5356d9aa3456c852ceb1a25",
+    "ocr.py": "df33c3ecb223def594ccef44f2c6dd82ba28b5f3645c9099bdbf511b66a84bb7"
+  },
+  "orders_sha256": "b949e26d696ae657b3c4eb7ebee6cf8df357ab3232a301fa6117903e1d7062f6",
+  "pages": [
+    {
+      "invoice": "004001",
+      "date": "2026-10-03",
+      "po": "004506",
+      "freight_cents": 0,
+      "total_cents": -156102,
+      "lines": [
+        {
+          "sku": "07348",
+          "qty": -12,
+          "unit_cents": 11165,
+          "amount_cents": -133980
+        },
+        {
+          "sku": "05814",
+          "qty": -1,
+          "unit_cents": 10218,
+          "amount_cents": -10218
+        },
+        {
+          "sku": "07638",
+          "qty": -1,
+          "unit_cents": 1032,
+          "amount_cents": -1032
+        },
+        {
+          "sku": "06249",
+          "qty": -8,
+          "unit_cents": 1359,
+          "amount_cents": -10872
+        }
+      ],
+      "issues": [],
+      "angle": 0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004506",
+          "text": "004506",
+          "box": [
+            989,
+            180,
+            1119,
+            209
+          ],
+          "confidence": 96.7
+        },
+        "date": {
+          "value": "2026-10-03",
+          "text": "2026-10-03",
+          "box": [
+            1023,
+            252,
+            1221,
+            281
+          ],
+          "confidence": 96.0
+        },
+        "invoice": {
+          "value": "004001",
+          "text": "004001",
+          "box": [
+            1065,
+            324,
+            1194,
+            353
+          ],
+          "confidence": 96.4
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            1054,
+            1438,
+            1128,
+            1467
+          ],
+          "confidence": 96.3
+        },
+        "total_cents": {
+          "value": -156102,
+          "text": "-1561.02",
+          "box": [
+            1018,
+            1515,
+            1170,
+            1544
+          ],
+          "confidence": 93.0
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07348",
+            "text": "07348",
+            "box": [
+              135,
+              672,
+              242,
+              700
+            ],
+            "confidence": 95.8
+          },
+          "qty": {
+            "value": -12,
+            "text": "-12",
+            "box": [
+              495,
+              673,
+              548,
+              701
+            ],
+            "confidence": 92.0
+          },
+          "unit_cents": {
+            "value": 11165,
+            "text": "111.65",
+            "box": [
+              802,
+              673,
+              917,
+              701
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": -133980,
+            "text": "-1339.80",
+            "box": [
+              1117,
+              673,
+              1270,
+              702
+            ],
+            "confidence": 93.0
+          }
+        },
+        {
+          "sku": {
+            "value": "05814",
+            "text": "05814",
+            "box": [
+              135,
+              790,
+              242,
+              818
+            ],
+            "confidence": 96.3
+          },
+          "qty": {
+            "value": -1,
+            "text": "-1",
+            "box": [
+              494,
+              791,
+              526,
+              819
+            ],
+            "confidence": 92.8
+          },
+          "unit_cents": {
+            "value": 10218,
+            "text": "102.18",
+            "box": [
+              802,
+              791,
+              918,
+              819
+            ],
+            "confidence": 96.7
+          },
+          "amount_cents": {
+            "value": -10218,
+            "text": "-102.18",
+            "box": [
+              1117,
+              791,
+              1248,
+              820
+            ],
+            "confidence": 91.8
+          }
+        },
+        {
+          "sku": {
+            "value": "07638",
+            "text": "07638",
+            "box": [
+              134,
+              908,
+              242,
+              936
+            ],
+            "confidence": 95.1
+          },
+          "qty": {
+            "value": -1,
+            "text": "-1",
+            "box": [
+              494,
+              909,
+              526,
+              937
+            ],
+            "confidence": 92.9
+          },
+          "unit_cents": {
+            "value": 1032,
+            "text": "10.32",
+            "box": [
+              802,
+              909,
+              895,
+              937
+            ],
+            "confidence": 94.8
+          },
+          "amount_cents": {
+            "value": -1032,
+            "text": "-10.32",
+            "box": [
+              1116,
+              909,
+              1225,
+              938
+            ],
+            "confidence": 91.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06249",
+            "text": "06249",
+            "box": [
+              134,
+              1026,
+              241,
+              1054
+            ],
+            "confidence": 95.9
+          },
+          "qty": {
+            "value": -8,
+            "text": "-8",
+            "box": [
+              494,
+              1027,
+              526,
+              1055
+            ],
+            "confidence": 90.6
+          },
+          "unit_cents": {
+            "value": 1359,
+            "text": "13.59",
+            "box": [
+              802,
+              1027,
+              895,
+              1055
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": -10872,
+            "text": "-108.72",
+            "box": [
+              1116,
+              1027,
+              1247,
+              1056
+            ],
+            "confidence": 91.4
+          }
+        }
+      ],
+      "file": "06cdc8bae5f45c48.png",
+      "page": 1,
+      "sha256": "8e864fa3f8c04bc7f617b4f21db55e56f79088cfd44a59a4339a5e9c71ebf3ee",
+      "elapsed_ms": 789,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003382",
+      "date": "2026-11-13",
+      "po": "004764",
+      "freight_cents": 1390,
+      "total_cents": 221852,
+      "lines": [
+        {
+          "sku": "05139",
+          "qty": 10,
+          "unit_cents": 10015,
+          "amount_cents": 100150
+        },
+        {
+          "sku": null,
+          "qty": 5,
+          "unit_cents": 14316,
+          "amount_cents": 71580
+        },
+        {
+          "sku": "05070",
+          "qty": 4,
+          "unit_cents": 6364,
+          "amount_cents": 25456
+        },
+        {
+          "sku": "05053",
+          "qty": 4,
+          "unit_cents": 5819,
+          "amount_cents": 23276
+        }
+      ],
+      "issues": [
+        "unreadable_table_cell",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "003382",
+          "text": "003382",
+          "box": [
+            337,
+            217,
+            477,
+            245
+          ],
+          "confidence": 64.1
+        },
+        "po": {
+          "value": "004764",
+          "text": "004764",
+          "box": [
+            217,
+            286,
+            358,
+            314
+          ],
+          "confidence": 73.5
+        },
+        "date": {
+          "value": "2026-11-13",
+          "text": "2026-11-13",
+          "box": [
+            266,
+            359,
+            500,
+            387
+          ],
+          "confidence": 95.3
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1194,
+            1423,
+            1309,
+            1451
+          ],
+          "confidence": 72.9
+        },
+        "total_cents": {
+          "value": 221852,
+          "text": "2218.52",
+          "box": [
+            1146,
+            1500,
+            1309,
+            1528
+          ],
+          "confidence": 96.7
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05139",
+            "text": "05139",
+            "box": [
+              163,
+              621,
+              279,
+              649
+            ],
+            "confidence": 52.6
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              456,
+              621,
+              499,
+              649
+            ],
+            "confidence": 85.3
+          },
+          "unit_cents": {
+            "value": 10015,
+            "text": "100.15",
+            "box": [
+              807,
+              621,
+              945,
+              649
+            ],
+            "confidence": 60.5
+          },
+          "amount_cents": {
+            "value": 100150,
+            "text": "1001.50",
+            "box": [
+              1155,
+              621,
+              1318,
+              649
+            ],
+            "confidence": 83.9
+          }
+        },
+        {
+          "sku": {
+            "value": null,
+            "text": "Q5571",
+            "box": [
+              163,
+              742,
+              278,
+              770
+            ],
+            "confidence": 49.0
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              457,
+              742,
+              474,
+              770
+            ],
+            "confidence": 96.4
+          },
+          "unit_cents": {
+            "value": 14316,
+            "text": "143.16",
+            "box": [
+              807,
+              742,
+              946,
+              770
+            ],
+            "confidence": 93.8
+          },
+          "amount_cents": {
+            "value": 71580,
+            "text": "715.80",
+            "box": [
+              1154,
+              742,
+              1294,
+              770
+            ],
+            "confidence": 95.3
+          }
+        },
+        {
+          "sku": {
+            "value": "05070",
+            "text": "05070",
+            "box": [
+              163,
+              863,
+              279,
+              891
+            ],
+            "confidence": 51.8
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              454,
+              863,
+              476,
+              891
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 6364,
+            "text": "63.64",
+            "box": [
+              807,
+              863,
+              923,
+              891
+            ],
+            "confidence": 94.8
+          },
+          "amount_cents": {
+            "value": 25456,
+            "text": "254.56",
+            "box": [
+              1155,
+              863,
+              1294,
+              891
+            ],
+            "confidence": 96.1
+          }
+        },
+        {
+          "sku": {
+            "value": "05053",
+            "text": "05053",
+            "box": [
+              163,
+              984,
+              278,
+              1012
+            ],
+            "confidence": 49.4
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              454,
+              984,
+              476,
+              1012
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 5819,
+            "text": "58.19",
+            "box": [
+              808,
+              984,
+              922,
+              1012
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 23276,
+            "text": "232.76",
+            "box": [
+              1155,
+              984,
+              1294,
+              1012
+            ],
+            "confidence": 95.7
+          }
+        }
+      ],
+      "file": "27e482566a894be1.png",
+      "page": 1,
+      "sha256": "9fe880993cb999c43638b9eb376fe2d1b2c1eab54cc25d3e0c2ca2a998f2d262",
+      "elapsed_ms": 726,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003633",
+      "date": "2026-11-06",
+      "po": "005010",
+      "freight_cents": 450,
+      "total_cents": 49911,
+      "lines": [
+        {
+          "sku": "07984",
+          "qty": 10,
+          "unit_cents": 4210,
+          "amount_cents": 42100
+        },
+        {
+          "sku": "07080",
+          "qty": 1,
+          "unit_cents": 3881,
+          "amount_cents": 3881
+        },
+        {
+          "sku": "05376",
+          "qty": 5,
+          "unit_cents": 696,
+          "amount_cents": 3480
+        }
+      ],
+      "issues": [],
+      "angle": -0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-11-06",
+          "text": "2026-11-06",
+          "box": [
+            621,
+            275,
+            834,
+            306
+          ],
+          "confidence": 96.7
+        },
+        "invoice": {
+          "value": "003633",
+          "text": "003633",
+          "box": [
+            671,
+            348,
+            805,
+            379
+          ],
+          "confidence": 95.8
+        },
+        "po": {
+          "value": "005010",
+          "text": "005010",
+          "box": [
+            585,
+            419,
+            721,
+            450
+          ],
+          "confidence": 96.4
+        },
+        "freight_cents": {
+          "value": 450,
+          "text": "4.50",
+          "box": [
+            304,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.4
+        },
+        "total_cents": {
+          "value": 49911,
+          "text": "499.11",
+          "box": [
+            267,
+            1583,
+            390,
+            1614
+          ],
+          "confidence": 95.5
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07984",
+            "text": "07984",
+            "box": [
+              130,
+              784,
+              243,
+              815
+            ],
+            "confidence": 96.1
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              503,
+              784,
+              544,
+              815
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 4210,
+            "text": "42.10",
+            "box": [
+              812,
+              784,
+              919,
+              815
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 42100,
+            "text": "421.00",
+            "box": [
+              1187,
+              784,
+              1317,
+              815
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07080",
+            "text": "07080",
+            "box": [
+              130,
+              894,
+              243,
+              925
+            ],
+            "confidence": 96.7
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              526,
+              894,
+              537,
+              925
+            ],
+            "confidence": 96.1
+          },
+          "unit_cents": {
+            "value": 3881,
+            "text": "38.81",
+            "box": [
+              815,
+              894,
+              912,
+              925
+            ],
+            "confidence": 94.7
+          },
+          "amount_cents": {
+            "value": 3881,
+            "text": "38.81",
+            "box": [
+              1213,
+              894,
+              1310,
+              925
+            ],
+            "confidence": 95.7
+          }
+        },
+        {
+          "sku": {
+            "value": "05376",
+            "text": "05376",
+            "box": [
+              130,
+              1004,
+              242,
+              1035
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              525,
+              1004,
+              543,
+              1035
+            ],
+            "confidence": 96.4
+          },
+          "unit_cents": {
+            "value": 696,
+            "text": "6.96",
+            "box": [
+              837,
+              1004,
+              918,
+              1035
+            ],
+            "confidence": 96.3
+          },
+          "amount_cents": {
+            "value": 3480,
+            "text": "34.80",
+            "box": [
+              1213,
+              1004,
+              1317,
+              1035
+            ],
+            "confidence": 95.4
+          }
+        }
+      ],
+      "file": "2895d15a625adc78.png",
+      "page": 1,
+      "sha256": "ac444c90c5280d6e4a017ac0aca38c99b7c3a94bf8ce9dcddfb9c72263e853f5",
+      "elapsed_ms": 735,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003739",
+      "date": "2026-11-01",
+      "po": "004450",
+      "freight_cents": 825,
+      "total_cents": 370109,
+      "lines": [
+        {
+          "sku": "08072",
+          "qty": 9,
+          "unit_cents": 8883,
+          "amount_cents": 79947
+        },
+        {
+          "sku": "06744",
+          "qty": 4,
+          "unit_cents": 2044,
+          "amount_cents": 8176
+        },
+        {
+          "sku": "04860",
+          "qty": 9,
+          "unit_cents": 6937,
+          "amount_cents": 62433
+        },
+        {
+          "sku": "07193",
+          "qty": 8,
+          "unit_cents": 10712,
+          "amount_cents": 85696
+        },
+        {
+          "sku": "05873",
+          "qty": 12,
+          "unit_cents": 11086,
+          "amount_cents": 133032
+        }
+      ],
+      "issues": [
+        "po_line_mismatch"
+      ],
+      "angle": 0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004450",
+          "text": "004450",
+          "box": [
+            989,
+            180,
+            1119,
+            209
+          ],
+          "confidence": 96.5
+        },
+        "date": {
+          "value": "2026-11-01",
+          "text": "2026-11-01",
+          "box": [
+            1023,
+            252,
+            1221,
+            281
+          ],
+          "confidence": 95.6
+        },
+        "invoice": {
+          "value": "003739",
+          "text": "003739",
+          "box": [
+            1065,
+            324,
+            1194,
+            353
+          ],
+          "confidence": 96.3
+        },
+        "freight_cents": {
+          "value": 825,
+          "text": "8.25",
+          "box": [
+            1054,
+            1438,
+            1127,
+            1467
+          ],
+          "confidence": 96.2
+        },
+        "total_cents": {
+          "value": 370109,
+          "text": "3701.09",
+          "box": [
+            1018,
+            1515,
+            1157,
+            1544
+          ],
+          "confidence": 96.2
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "08072",
+            "text": "08072",
+            "box": [
+              135,
+              672,
+              241,
+              700
+            ],
+            "confidence": 96.5
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              495,
+              673,
+              514,
+              701
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 8883,
+            "text": "88.83",
+            "box": [
+              800,
+              673,
+              895,
+              701
+            ],
+            "confidence": 95.7
+          },
+          "amount_cents": {
+            "value": 79947,
+            "text": "799.47",
+            "box": [
+              1117,
+              673,
+              1235,
+              702
+            ],
+            "confidence": 95.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06744",
+            "text": "06744",
+            "box": [
+              135,
+              790,
+              242,
+              818
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              494,
+              791,
+              514,
+              819
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 2044,
+            "text": "20.44",
+            "box": [
+              800,
+              791,
+              896,
+              819
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": 8176,
+            "text": "81.76",
+            "box": [
+              1117,
+              791,
+              1213,
+              820
+            ],
+            "confidence": 95.1
+          }
+        },
+        {
+          "sku": {
+            "value": "04860",
+            "text": "04860",
+            "box": [
+              134,
+              908,
+              242,
+              936
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              495,
+              909,
+              513,
+              937
+            ],
+            "confidence": 96.7
+          },
+          "unit_cents": {
+            "value": 6937,
+            "text": "69.37",
+            "box": [
+              800,
+              909,
+              895,
+              937
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": 62433,
+            "text": "624.33",
+            "box": [
+              1117,
+              909,
+              1234,
+              938
+            ],
+            "confidence": 95.9
+          }
+        },
+        {
+          "sku": {
+            "value": "07193",
+            "text": "07193",
+            "box": [
+              134,
+              1026,
+              241,
+              1054
+            ],
+            "confidence": 96.0
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              495,
+              1027,
+              514,
+              1055
+            ],
+            "confidence": 96.7
+          },
+          "unit_cents": {
+            "value": 10712,
+            "text": "107.12",
+            "box": [
+              802,
+              1027,
+              917,
+              1055
+            ],
+            "confidence": 96.0
+          },
+          "amount_cents": {
+            "value": 85696,
+            "text": "856.96",
+            "box": [
+              1117,
+              1027,
+              1235,
+              1056
+            ],
+            "confidence": 96.8
+          }
+        },
+        {
+          "sku": {
+            "value": "05873",
+            "text": "05873",
+            "box": [
+              134,
+              1144,
+              240,
+              1172
+            ],
+            "confidence": 96.3
+          },
+          "qty": {
+            "value": 12,
+            "text": "12",
+            "box": [
+              496,
+              1145,
+              535,
+              1173
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 11086,
+            "text": "110.86",
+            "box": [
+              801,
+              1145,
+              917,
+              1173
+            ],
+            "confidence": 95.5
+          },
+          "amount_cents": {
+            "value": 133032,
+            "text": "1330.32",
+            "box": [
+              1118,
+              1145,
+              1256,
+              1174
+            ],
+            "confidence": 96.4
+          }
+        }
+      ],
+      "file": "2b584327f1881d5c.png",
+      "page": 1,
+      "sha256": "abb89866f28572828e6e7e9433a12b7c1238cf3ae52012249af835edc12068da",
+      "elapsed_ms": 779,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "004057",
+      "date": "2026-10-22",
+      "po": "005007",
+      "freight_cents": 0,
+      "total_cents": null,
+      "lines": [
+        {
+          "sku": "04875",
+          "qty": 8,
+          "unit_cents": 2372,
+          "amount_cents": 18976
+        },
+        {
+          "sku": "04991",
+          "qty": 10,
+          "unit_cents": 8616,
+          "amount_cents": 86160
+        },
+        {
+          "sku": "04917",
+          "qty": 9,
+          "unit_cents": 15409,
+          "amount_cents": 138681
+        },
+        {
+          "sku": "07668",
+          "qty": 4,
+          "unit_cents": 8037,
+          "amount_cents": 32148
+        }
+      ],
+      "issues": [
+        "unreadable_total_cents",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-10-22",
+          "text": "2026-10-22",
+          "box": [
+            621,
+            275,
+            834,
+            306
+          ],
+          "confidence": 96.4
+        },
+        "invoice": {
+          "value": "004057",
+          "text": "004057",
+          "box": [
+            671,
+            348,
+            807,
+            379
+          ],
+          "confidence": 96.1
+        },
+        "po": {
+          "value": "005007",
+          "text": "005007",
+          "box": [
+            585,
+            419,
+            721,
+            450
+          ],
+          "confidence": 96.4
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            305,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.5
+        },
+        "total_cents": {
+          "value": null,
+          "text": "2759.65",
+          "box": [
+            268,
+            1583,
+            419,
+            1614
+          ],
+          "confidence": 34.8
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "04875",
+            "text": "04875",
+            "box": [
+              130,
+              784,
+              242,
+              815
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              524,
+              784,
+              543,
+              815
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 2372,
+            "text": "23.72",
+            "box": [
+              813,
+              784,
+              918,
+              815
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 18976,
+            "text": "189.76",
+            "box": [
+              1191,
+              784,
+              1316,
+              815
+            ],
+            "confidence": 96.7
+          }
+        },
+        {
+          "sku": {
+            "value": "04991",
+            "text": "04991",
+            "box": [
+              130,
+              894,
+              236,
+              925
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              503,
+              894,
+              544,
+              925
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 8616,
+            "text": "86.16",
+            "box": [
+              814,
+              894,
+              918,
+              925
+            ],
+            "confidence": 96.3
+          },
+          "amount_cents": {
+            "value": 86160,
+            "text": "861.60",
+            "box": [
+              1189,
+              894,
+              1317,
+              925
+            ],
+            "confidence": 96.0
+          }
+        },
+        {
+          "sku": {
+            "value": "04917",
+            "text": "04917",
+            "box": [
+              130,
+              1004,
+              243,
+              1035
+            ],
+            "confidence": 95.2
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              524,
+              1004,
+              543,
+              1035
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 15409,
+            "text": "154.09",
+            "box": [
+              793,
+              1004,
+              918,
+              1035
+            ],
+            "confidence": 95.6
+          },
+          "amount_cents": {
+            "value": 138681,
+            "text": "1386.81",
+            "box": [
+              1168,
+              1004,
+              1310,
+              1035
+            ],
+            "confidence": 96.0
+          }
+        },
+        {
+          "sku": {
+            "value": "07668",
+            "text": "07668",
+            "box": [
+              130,
+              1114,
+              242,
+              1145
+            ],
+            "confidence": 96.3
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              1114,
+              544,
+              1145
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 8037,
+            "text": "80.37",
+            "box": [
+              814,
+              1114,
+              919,
+              1145
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 32148,
+            "text": "321.48",
+            "box": [
+              1190,
+              1114,
+              1316,
+              1145
+            ],
+            "confidence": 96.6
+          }
+        }
+      ],
+      "file": "35d7af90133c13fb.png",
+      "page": 1,
+      "sha256": "6a6c46826b05e9a792e3bacc8eb614a2597745609bcfa5b143f1c2341e28951c",
+      "elapsed_ms": 671,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003485",
+      "date": "2026-10-17",
+      "po": "004533",
+      "freight_cents": 0,
+      "total_cents": 182698,
+      "lines": [
+        {
+          "sku": "06990",
+          "qty": 1,
+          "unit_cents": 11164,
+          "amount_cents": 11164
+        },
+        {
+          "sku": "06414",
+          "qty": 2,
+          "unit_cents": 9003,
+          "amount_cents": null
+        },
+        {
+          "sku": "05057",
+          "qty": 8,
+          "unit_cents": 4711,
+          "amount_cents": 37688
+        },
+        {
+          "sku": "06195",
+          "qty": 8,
+          "unit_cents": 14480,
+          "amount_cents": 115840
+        }
+      ],
+      "issues": [
+        "unreadable_table_cell",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004533",
+          "text": "004533",
+          "box": [
+            988,
+            180,
+            1117,
+            208
+          ],
+          "confidence": 95.8
+        },
+        "date": {
+          "value": "2026-10-17",
+          "text": "2026-10-17",
+          "box": [
+            1022,
+            252,
+            1220,
+            280
+          ],
+          "confidence": 95.8
+        },
+        "invoice": {
+          "value": "003485",
+          "text": "003485",
+          "box": [
+            1064,
+            324,
+            1193,
+            352
+          ],
+          "confidence": 96.6
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            1054,
+            1438,
+            1129,
+            1466
+          ],
+          "confidence": 96.9
+        },
+        "total_cents": {
+          "value": 182698,
+          "text": "1826.98",
+          "box": [
+            1021,
+            1515,
+            1159,
+            1543
+          ],
+          "confidence": 96.7
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "06990",
+            "text": "06990",
+            "box": [
+              134,
+              673,
+              242,
+              701
+            ],
+            "confidence": 96.5
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              497,
+              673,
+              513,
+              701
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 11164,
+            "text": "111.64",
+            "box": [
+              802,
+              673,
+              918,
+              701
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 11164,
+            "text": "111.64",
+            "box": [
+              1119,
+              673,
+              1235,
+              701
+            ],
+            "confidence": 96.4
+          }
+        },
+        {
+          "sku": {
+            "value": "06414",
+            "text": "06414",
+            "box": [
+              134,
+              791,
+              242,
+              819
+            ],
+            "confidence": 95.7
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              495,
+              791,
+              513,
+              819
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 9003,
+            "text": "90.03",
+            "box": [
+              800,
+              791,
+              895,
+              819
+            ],
+            "confidence": 96.9
+          },
+          "amount_cents": {
+            "value": null,
+            "text": "180.0",
+            "box": [
+              1119,
+              791,
+              1213,
+              819
+            ],
+            "confidence": 96.1
+          }
+        },
+        {
+          "sku": {
+            "value": "05057",
+            "text": "05057",
+            "box": [
+              134,
+              909,
+              241,
+              937
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              495,
+              909,
+              514,
+              937
+            ],
+            "confidence": 96.8
+          },
+          "unit_cents": {
+            "value": 4711,
+            "text": "47.11",
+            "box": [
+              799,
+              909,
+              895,
+              937
+            ],
+            "confidence": 96.3
+          },
+          "amount_cents": {
+            "value": 37688,
+            "text": "376.88",
+            "box": [
+              1117,
+              909,
+              1235,
+              937
+            ],
+            "confidence": 96.3
+          }
+        },
+        {
+          "sku": {
+            "value": "06195",
+            "text": "06195",
+            "box": [
+              134,
+              1027,
+              241,
+              1055
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              495,
+              1027,
+              514,
+              1055
+            ],
+            "confidence": 96.8
+          },
+          "unit_cents": {
+            "value": 14480,
+            "text": "144.80",
+            "box": [
+              802,
+              1027,
+              918,
+              1055
+            ],
+            "confidence": 95.4
+          },
+          "amount_cents": {
+            "value": 115840,
+            "text": "1158.40",
+            "box": [
+              1119,
+              1027,
+              1257,
+              1055
+            ],
+            "confidence": 96.6
+          }
+        }
+      ],
+      "file": "474af06447e69121.png",
+      "page": 1,
+      "sha256": "3653325822014888bbe7136726cbab094d6bb821af223bb0a6cbbf139371f4c0",
+      "elapsed_ms": 691,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "004113",
+      "date": "2026-10-12",
+      "po": "005077",
+      "freight_cents": null,
+      "total_cents": 61155,
+      "lines": [
+        {
+          "sku": "06343",
+          "qty": 3,
+          "unit_cents": 9303,
+          "amount_cents": 27909
+        },
+        {
+          "sku": "06856",
+          "qty": 2,
+          "unit_cents": 1491,
+          "amount_cents": 2982
+        },
+        {
+          "sku": "07428",
+          "qty": 6,
+          "unit_cents": 5044,
+          "amount_cents": 30264
+        }
+      ],
+      "issues": [
+        "unreadable_freight_cents",
+        "po_line_mismatch",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "004113",
+          "text": "004113",
+          "box": [
+            337,
+            217,
+            476,
+            245
+          ],
+          "confidence": 54.6
+        },
+        "po": {
+          "value": "005077",
+          "text": "005077",
+          "box": [
+            217,
+            286,
+            357,
+            314
+          ],
+          "confidence": 73.3
+        },
+        "date": {
+          "value": "2026-10-12",
+          "text": "2026-10-12",
+          "box": [
+            266,
+            359,
+            501,
+            387
+          ],
+          "confidence": 93.9
+        },
+        "freight_cents": {
+          "value": null,
+          "text": "2.00",
+          "box": [
+            1193,
+            1423,
+            1285,
+            1451
+          ],
+          "confidence": 9.4
+        },
+        "total_cents": {
+          "value": 61155,
+          "text": "611.55",
+          "box": [
+            1146,
+            1500,
+            1284,
+            1528
+          ],
+          "confidence": 96.7
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "06343",
+            "text": "06343",
+            "box": [
+              163,
+              621,
+              278,
+              649
+            ],
+            "confidence": 81.9
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              456,
+              621,
+              474,
+              649
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 9303,
+            "text": "93.03",
+            "box": [
+              806,
+              621,
+              921,
+              649
+            ],
+            "confidence": 74.8
+          },
+          "amount_cents": {
+            "value": 27909,
+            "text": "279.09",
+            "box": [
+              1155,
+              621,
+              1294,
+              649
+            ],
+            "confidence": 89.3
+          }
+        },
+        {
+          "sku": {
+            "value": "06856",
+            "text": "06856",
+            "box": [
+              163,
+              742,
+              279,
+              770
+            ],
+            "confidence": 82.6
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              456,
+              742,
+              475,
+              770
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 1491,
+            "text": "14.91",
+            "box": [
+              807,
+              742,
+              921,
+              770
+            ],
+            "confidence": 95.4
+          },
+          "amount_cents": {
+            "value": 2982,
+            "text": "29.82",
+            "box": [
+              1155,
+              742,
+              1270,
+              770
+            ],
+            "confidence": 96.2
+          }
+        },
+        {
+          "sku": {
+            "value": "07428",
+            "text": "07428",
+            "box": [
+              163,
+              863,
+              279,
+              891
+            ],
+            "confidence": 63.7
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              863,
+              475,
+              891
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 5044,
+            "text": "50.44",
+            "box": [
+              808,
+              863,
+              923,
+              891
+            ],
+            "confidence": 95.3
+          },
+          "amount_cents": {
+            "value": 30264,
+            "text": "302.64",
+            "box": [
+              1155,
+              863,
+              1295,
+              891
+            ],
+            "confidence": 92.7
+          }
+        }
+      ],
+      "file": "6ed3885b937844f1.png",
+      "page": 1,
+      "sha256": "4503d7cde4454d68e51df58848ef91345fe0daf9346f3d52b592aedc1bd679b5",
+      "elapsed_ms": 654,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003348",
+      "date": "2026-10-24",
+      "po": "004441",
+      "freight_cents": 1390,
+      "total_cents": 54582,
+      "lines": [
+        {
+          "sku": "06719",
+          "qty": 5,
+          "unit_cents": 1199,
+          "amount_cents": 5995
+        },
+        {
+          "sku": "07054",
+          "qty": 3,
+          "unit_cents": 8201,
+          "amount_cents": 24603
+        },
+        {
+          "sku": "07328",
+          "qty": 2,
+          "unit_cents": 11297,
+          "amount_cents": 22594
+        }
+      ],
+      "issues": [],
+      "angle": -0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-10-24",
+          "text": "2026-10-24",
+          "box": [
+            622,
+            275,
+            836,
+            306
+          ],
+          "confidence": 96.7
+        },
+        "invoice": {
+          "value": "003348",
+          "text": "003348",
+          "box": [
+            672,
+            348,
+            807,
+            379
+          ],
+          "confidence": 96.8
+        },
+        "po": {
+          "value": "004441",
+          "text": "004441",
+          "box": [
+            586,
+            419,
+            715,
+            450
+          ],
+          "confidence": 96.8
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            307,
+            1505,
+            410,
+            1537
+          ],
+          "confidence": 96.8
+        },
+        "total_cents": {
+          "value": 54582,
+          "text": "545.82",
+          "box": [
+            269,
+            1582,
+            395,
+            1614
+          ],
+          "confidence": 96.6
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "06719",
+            "text": "06719",
+            "box": [
+              130,
+              783,
+              242,
+              814
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              525,
+              784,
+              543,
+              815
+            ],
+            "confidence": 96.7
+          },
+          "unit_cents": {
+            "value": 1199,
+            "text": "11.99",
+            "box": [
+              816,
+              784,
+              918,
+              815
+            ],
+            "confidence": 96.5
+          },
+          "amount_cents": {
+            "value": 5995,
+            "text": "59.95",
+            "box": [
+              1213,
+              785,
+              1316,
+              816
+            ],
+            "confidence": 93.1
+          }
+        },
+        {
+          "sku": {
+            "value": "07054",
+            "text": "07054",
+            "box": [
+              130,
+              893,
+              243,
+              924
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              525,
+              894,
+              542,
+              925
+            ],
+            "confidence": 96.5
+          },
+          "unit_cents": {
+            "value": 8201,
+            "text": "82.01",
+            "box": [
+              814,
+              894,
+              912,
+              925
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": 24603,
+            "text": "246.03",
+            "box": [
+              1189,
+              895,
+              1315,
+              926
+            ],
+            "confidence": 96.8
+          }
+        },
+        {
+          "sku": {
+            "value": "07328",
+            "text": "07328",
+            "box": [
+              130,
+              1003,
+              242,
+              1034
+            ],
+            "confidence": 96.3
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              523,
+              1004,
+              543,
+              1035
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 11297,
+            "text": "112.97",
+            "box": [
+              793,
+              1004,
+              919,
+              1035
+            ],
+            "confidence": 95.9
+          },
+          "amount_cents": {
+            "value": 22594,
+            "text": "225.94",
+            "box": [
+              1188,
+              1005,
+              1317,
+              1036
+            ],
+            "confidence": 96.5
+          }
+        }
+      ],
+      "file": "70828a3cf32cb48e.png",
+      "page": 1,
+      "sha256": "956c5bfeffb63ed1c04b99c9e7862faf355db6c10475a4d4d4e8cc4e4ff9fb70",
+      "elapsed_ms": 726,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003743",
+      "date": "2026-10-05",
+      "po": null,
+      "freight_cents": 1390,
+      "total_cents": 311101,
+      "lines": [
+        {
+          "sku": "06641",
+          "qty": 6,
+          "unit_cents": 1532,
+          "amount_cents": 9192
+        },
+        {
+          "sku": "07700",
+          "qty": 3,
+          "unit_cents": 11657,
+          "amount_cents": 34971
+        },
+        {
+          "sku": "05310",
+          "qty": 6,
+          "unit_cents": 4168,
+          "amount_cents": 25008
+        },
+        {
+          "sku": "65615",
+          "qty": 10,
+          "unit_cents": 9693,
+          "amount_cents": 96930
+        },
+        {
+          "sku": "08107",
+          "qty": 10,
+          "unit_cents": 14361,
+          "amount_cents": 143610
+        }
+      ],
+      "issues": [
+        "unreadable_po",
+        "ocr_disagreement"
+      ],
+      "angle": -0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "003743",
+          "text": "003743",
+          "box": [
+            338,
+            216,
+            477,
+            245
+          ],
+          "confidence": 83.1
+        },
+        "po": {
+          "value": null,
+          "text": "004727",
+          "box": [
+            218,
+            285,
+            358,
+            314
+          ],
+          "confidence": 23.1
+        },
+        "date": {
+          "value": "2026-10-05",
+          "text": "2026-10-05",
+          "box": [
+            267,
+            358,
+            501,
+            387
+          ],
+          "confidence": 91.1
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1193,
+            1424,
+            1309,
+            1452
+          ],
+          "confidence": 73.0
+        },
+        "total_cents": {
+          "value": 311101,
+          "text": "3111.01",
+          "box": [
+            1145,
+            1501,
+            1308,
+            1529
+          ],
+          "confidence": 93.2
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "06641",
+            "text": "06641",
+            "box": [
+              163,
+              620,
+              279,
+              648
+            ],
+            "confidence": 86.5
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              620,
+              476,
+              649
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 1532,
+            "text": "15.32",
+            "box": [
+              807,
+              621,
+              922,
+              649
+            ],
+            "confidence": 95.9
+          },
+          "amount_cents": {
+            "value": 9192,
+            "text": "91.92",
+            "box": [
+              1155,
+              622,
+              1270,
+              650
+            ],
+            "confidence": 94.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07700",
+            "text": "07700",
+            "box": [
+              163,
+              741,
+              280,
+              769
+            ],
+            "confidence": 70.6
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              457,
+              741,
+              474,
+              770
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 11657,
+            "text": "116.57",
+            "box": [
+              807,
+              742,
+              946,
+              771
+            ],
+            "confidence": 95.0
+          },
+          "amount_cents": {
+            "value": 34971,
+            "text": "349.71",
+            "box": [
+              1156,
+              743,
+              1294,
+              771
+            ],
+            "confidence": 94.7
+          }
+        },
+        {
+          "sku": {
+            "value": "05310",
+            "text": "05310",
+            "box": [
+              163,
+              862,
+              279,
+              890
+            ],
+            "confidence": 60.7
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              862,
+              475,
+              891
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 4168,
+            "text": "41.68",
+            "box": [
+              805,
+              863,
+              922,
+              891
+            ],
+            "confidence": 95.5
+          },
+          "amount_cents": {
+            "value": 25008,
+            "text": "250.08",
+            "box": [
+              1155,
+              864,
+              1294,
+              892
+            ],
+            "confidence": 89.0
+          }
+        },
+        {
+          "sku": {
+            "value": "65615",
+            "text": "65615",
+            "box": [
+              163,
+              983,
+              278,
+              1011
+            ],
+            "confidence": 48.7
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              456,
+              983,
+              499,
+              1012
+            ],
+            "confidence": 94.8
+          },
+          "unit_cents": {
+            "value": 9693,
+            "text": "96.93",
+            "box": [
+              806,
+              984,
+              921,
+              1012
+            ],
+            "confidence": 95.0
+          },
+          "amount_cents": {
+            "value": 96930,
+            "text": "969.30",
+            "box": [
+              1154,
+              985,
+              1294,
+              1013
+            ],
+            "confidence": 95.6
+          }
+        },
+        {
+          "sku": {
+            "value": "08107",
+            "text": "08107",
+            "box": [
+              163,
+              1104,
+              278,
+              1132
+            ],
+            "confidence": 89.3
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              456,
+              1104,
+              499,
+              1133
+            ],
+            "confidence": 95.6
+          },
+          "unit_cents": {
+            "value": 14361,
+            "text": "143.61",
+            "box": [
+              807,
+              1105,
+              945,
+              1133
+            ],
+            "confidence": 85.5
+          },
+          "amount_cents": {
+            "value": 143610,
+            "text": "1436.10",
+            "box": [
+              1155,
+              1106,
+              1318,
+              1134
+            ],
+            "confidence": 95.4
+          }
+        }
+      ],
+      "file": "7cf0ef05c05b1def.png",
+      "page": 1,
+      "sha256": "d8725a2fb291a67227796cb8ab752b7b6159d5008ba6b374655bbebc27c1084f",
+      "elapsed_ms": 1053,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003751",
+      "date": "2026-10-20",
+      "po": "004619",
+      "freight_cents": 0,
+      "total_cents": 161660,
+      "lines": [
+        {
+          "sku": "08043",
+          "qty": 4,
+          "unit_cents": 12803,
+          "amount_cents": 51212
+        },
+        {
+          "sku": "08019",
+          "qty": 4,
+          "unit_cents": null,
+          "amount_cents": 54936
+        },
+        {
+          "sku": "05006",
+          "qty": 4,
+          "unit_cents": 13449,
+          "amount_cents": 53796
+        },
+        {
+          "sku": "06672",
+          "qty": 4,
+          "unit_cents": 429,
+          "amount_cents": 1716
+        }
+      ],
+      "issues": [
+        "blue_ink_near_value",
+        "unreadable_table_cell",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": [
+        714,
+        893,
+        793,
+        932
+      ],
+      "fields": {
+        "date": {
+          "value": "2026-10-20",
+          "text": "2026-10-20",
+          "box": [
+            621,
+            275,
+            835,
+            306
+          ],
+          "confidence": 96.1
+        },
+        "invoice": {
+          "value": "003751",
+          "text": "003751",
+          "box": [
+            671,
+            348,
+            800,
+            379
+          ],
+          "confidence": 96.5
+        },
+        "po": {
+          "value": "004619",
+          "text": "004619",
+          "box": [
+            585,
+            419,
+            720,
+            450
+          ],
+          "confidence": 97.0
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            305,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.5
+        },
+        "total_cents": {
+          "value": 161660,
+          "text": "1616.60",
+          "box": [
+            271,
+            1583,
+            420,
+            1614
+          ],
+          "confidence": 96.1
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "08043",
+            "text": "08043",
+            "box": [
+              130,
+              784,
+              241,
+              815
+            ],
+            "confidence": 96.8
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              784,
+              544,
+              815
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 12803,
+            "text": "128.03",
+            "box": [
+              793,
+              784,
+              917,
+              815
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": 51212,
+            "text": "512.12",
+            "box": [
+              1190,
+              784,
+              1316,
+              815
+            ],
+            "confidence": 94.8
+          }
+        },
+        {
+          "sku": {
+            "value": "08019",
+            "text": "08019",
+            "box": [
+              130,
+              894,
+              242,
+              925
+            ],
+            "confidence": 96.8
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              894,
+              544,
+              925
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": null,
+            "text": "47-137.34",
+            "box": [
+              714,
+              888,
+              919,
+              936
+            ],
+            "confidence": 37.1
+          },
+          "amount_cents": {
+            "value": 54936,
+            "text": "549.36",
+            "box": [
+              1190,
+              894,
+              1316,
+              925
+            ],
+            "confidence": 95.9
+          }
+        },
+        {
+          "sku": {
+            "value": "05006",
+            "text": "05006",
+            "box": [
+              130,
+              1004,
+              242,
+              1035
+            ],
+            "confidence": 96.8
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              1004,
+              544,
+              1035
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 13449,
+            "text": "134.49",
+            "box": [
+              793,
+              1004,
+              918,
+              1035
+            ],
+            "confidence": 95.2
+          },
+          "amount_cents": {
+            "value": 53796,
+            "text": "537.96",
+            "box": [
+              1190,
+              1004,
+              1316,
+              1035
+            ],
+            "confidence": 95.3
+          }
+        },
+        {
+          "sku": {
+            "value": "06672",
+            "text": "06672",
+            "box": [
+              130,
+              1114,
+              242,
+              1145
+            ],
+            "confidence": 96.0
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              1114,
+              544,
+              1145
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 429,
+            "text": "4.29",
+            "box": [
+              835,
+              1114,
+              918,
+              1145
+            ],
+            "confidence": 96.0
+          },
+          "amount_cents": {
+            "value": 1716,
+            "text": "17.16",
+            "box": [
+              1214,
+              1114,
+              1316,
+              1145
+            ],
+            "confidence": 96.7
+          }
+        }
+      ],
+      "file": "8ce1962304bf622e.png",
+      "page": 1,
+      "sha256": "4aa662cd096fb91d2a0d5cc7006ddba77ecf3db4742625b592ddc7c2363e5cbf",
+      "elapsed_ms": 677,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003337",
+      "date": "2026-11-06",
+      "po": "004906",
+      "freight_cents": 1390,
+      "total_cents": 307592,
+      "lines": [
+        {
+          "sku": "05276",
+          "qty": 11,
+          "unit_cents": 5681,
+          "amount_cents": 62491
+        },
+        {
+          "sku": "07414",
+          "qty": 7,
+          "unit_cents": 5857,
+          "amount_cents": 40999
+        },
+        {
+          "sku": "07186",
+          "qty": 12,
+          "unit_cents": 11411,
+          "amount_cents": 136932
+        },
+        {
+          "sku": "05520",
+          "qty": 12,
+          "unit_cents": 5014,
+          "amount_cents": 60168
+        },
+        {
+          "sku": "07432",
+          "qty": 1,
+          "unit_cents": 5612,
+          "amount_cents": 5612
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004906",
+          "text": "004906",
+          "box": [
+            989,
+            180,
+            1118,
+            208
+          ],
+          "confidence": 96.8
+        },
+        "date": {
+          "value": "2026-11-06",
+          "text": "2026-11-06",
+          "box": [
+            1022,
+            252,
+            1221,
+            280
+          ],
+          "confidence": 96.3
+        },
+        "invoice": {
+          "value": "003337",
+          "text": "003337",
+          "box": [
+            1065,
+            324,
+            1193,
+            352
+          ],
+          "confidence": 96.7
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1057,
+            1438,
+            1151,
+            1466
+          ],
+          "confidence": 96.9
+        },
+        "total_cents": {
+          "value": 307592,
+          "text": "3075.92",
+          "box": [
+            1019,
+            1515,
+            1158,
+            1543
+          ],
+          "confidence": 96.1
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05276",
+            "text": "05276",
+            "box": [
+              135,
+              673,
+              242,
+              701
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 11,
+            "text": "11",
+            "box": [
+              497,
+              673,
+              535,
+              701
+            ],
+            "confidence": 96.1
+          },
+          "unit_cents": {
+            "value": 5681,
+            "text": "56.81",
+            "box": [
+              800,
+              673,
+              895,
+              701
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": 62491,
+            "text": "624.91",
+            "box": [
+              1117,
+              673,
+              1234,
+              701
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07414",
+            "text": "07414",
+            "box": [
+              135,
+              791,
+              242,
+              819
+            ],
+            "confidence": 95.5
+          },
+          "qty": {
+            "value": 7,
+            "text": "7",
+            "box": [
+              495,
+              791,
+              513,
+              819
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 5857,
+            "text": "58.57",
+            "box": [
+              800,
+              791,
+              895,
+              819
+            ],
+            "confidence": 96.9
+          },
+          "amount_cents": {
+            "value": 40999,
+            "text": "409.99",
+            "box": [
+              1116,
+              791,
+              1234,
+              819
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07186",
+            "text": "07186",
+            "box": [
+              135,
+              909,
+              242,
+              937
+            ],
+            "confidence": 96.1
+          },
+          "qty": {
+            "value": 12,
+            "text": "12",
+            "box": [
+              497,
+              909,
+              535,
+              937
+            ],
+            "confidence": 96.5
+          },
+          "unit_cents": {
+            "value": 11411,
+            "text": "114.11",
+            "box": [
+              802,
+              909,
+              917,
+              937
+            ],
+            "confidence": 95.5
+          },
+          "amount_cents": {
+            "value": 136932,
+            "text": "1369.32",
+            "box": [
+              1119,
+              909,
+              1256,
+              937
+            ],
+            "confidence": 96.7
+          }
+        },
+        {
+          "sku": {
+            "value": "05520",
+            "text": "05520",
+            "box": [
+              135,
+              1027,
+              242,
+              1055
+            ],
+            "confidence": 96.0
+          },
+          "qty": {
+            "value": 12,
+            "text": "12",
+            "box": [
+              497,
+              1027,
+              535,
+              1055
+            ],
+            "confidence": 96.5
+          },
+          "unit_cents": {
+            "value": 5014,
+            "text": "50.14",
+            "box": [
+              800,
+              1027,
+              896,
+              1055
+            ],
+            "confidence": 96.2
+          },
+          "amount_cents": {
+            "value": 60168,
+            "text": "601.68",
+            "box": [
+              1117,
+              1027,
+              1235,
+              1055
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07432",
+            "text": "07432",
+            "box": [
+              135,
+              1145,
+              241,
+              1173
+            ],
+            "confidence": 95.3
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              497,
+              1145,
+              513,
+              1173
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 5612,
+            "text": "56.12",
+            "box": [
+              800,
+              1145,
+              895,
+              1173
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 5612,
+            "text": "56.12",
+            "box": [
+              1117,
+              1145,
+              1212,
+              1173
+            ],
+            "confidence": 96.1
+          }
+        }
+      ],
+      "file": "8de9c852b652a7ce.png",
+      "page": 1,
+      "sha256": "6256b83a4de5ac372e3e51f74b75624ededb5e5c5b8496ff93b7e1c589808a63",
+      "elapsed_ms": 550,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003678",
+      "date": "2026-11-12",
+      "po": "805180",
+      "freight_cents": 1390,
+      "total_cents": 114258,
+      "lines": [
+        {
+          "sku": "05486",
+          "qty": 6,
+          "unit_cents": 8692,
+          "amount_cents": 52152
+        },
+        {
+          "sku": "07050",
+          "qty": 10,
+          "unit_cents": 3103,
+          "amount_cents": 31030
+        },
+        {
+          "sku": "08190",
+          "qty": 4,
+          "unit_cents": 6342,
+          "amount_cents": 25368
+        },
+        {
+          "sku": "04988",
+          "qty": 1,
+          "unit_cents": 4318,
+          "amount_cents": 4318
+        }
+      ],
+      "issues": [
+        "unknown_po",
+        "ocr_disagreement"
+      ],
+      "angle": 0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 1,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "003678",
+          "text": "003678",
+          "box": [
+            338,
+            216,
+            478,
+            245
+          ],
+          "confidence": 78.0
+        },
+        "po": {
+          "value": "805180",
+          "text": "805180",
+          "box": [
+            218,
+            285,
+            358,
+            314
+          ],
+          "confidence": 63.7
+        },
+        "date": {
+          "value": "2026-11-12",
+          "text": "2026-11-12",
+          "box": [
+            267,
+            358,
+            502,
+            387
+          ],
+          "confidence": 95.7
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1193,
+            1423,
+            1309,
+            1452
+          ],
+          "confidence": 71.4
+        },
+        "total_cents": {
+          "value": 114258,
+          "text": "1142.58",
+          "box": [
+            1145,
+            1500,
+            1308,
+            1529
+          ],
+          "confidence": 96.5
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05486",
+            "text": "05486",
+            "box": [
+              163,
+              620,
+              280,
+              648
+            ],
+            "confidence": 78.8
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              620,
+              476,
+              649
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 8692,
+            "text": "86.92",
+            "box": [
+              807,
+              621,
+              922,
+              649
+            ],
+            "confidence": 96.5
+          },
+          "amount_cents": {
+            "value": 52152,
+            "text": "521.52",
+            "box": [
+              1156,
+              621,
+              1294,
+              650
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07050",
+            "text": "07050",
+            "box": [
+              163,
+              741,
+              280,
+              769
+            ],
+            "confidence": 81.7
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              456,
+              741,
+              500,
+              770
+            ],
+            "confidence": 90.5
+          },
+          "unit_cents": {
+            "value": 3103,
+            "text": "31.03",
+            "box": [
+              807,
+              742,
+              921,
+              770
+            ],
+            "confidence": 95.6
+          },
+          "amount_cents": {
+            "value": 31030,
+            "text": "310.30",
+            "box": [
+              1156,
+              742,
+              1295,
+              771
+            ],
+            "confidence": 92.5
+          }
+        },
+        {
+          "sku": {
+            "value": "08190",
+            "text": "08190",
+            "box": [
+              163,
+              862,
+              279,
+              890
+            ],
+            "confidence": 89.6
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              454,
+              862,
+              476,
+              891
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 6342,
+            "text": "63.42",
+            "box": [
+              807,
+              863,
+              922,
+              891
+            ],
+            "confidence": 92.7
+          },
+          "amount_cents": {
+            "value": 25368,
+            "text": "253.68",
+            "box": [
+              1155,
+              863,
+              1294,
+              892
+            ],
+            "confidence": 96.4
+          }
+        },
+        {
+          "sku": {
+            "value": "04988",
+            "text": "04988",
+            "box": [
+              163,
+              983,
+              279,
+              1011
+            ],
+            "confidence": 94.9
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              456,
+              983,
+              475,
+              1012
+            ],
+            "confidence": 96.0
+          },
+          "unit_cents": {
+            "value": 4318,
+            "text": "43.18",
+            "box": [
+              805,
+              984,
+              922,
+              1012
+            ],
+            "confidence": 96.3
+          },
+          "amount_cents": {
+            "value": 4318,
+            "text": "43.18",
+            "box": [
+              1153,
+              984,
+              1270,
+              1013
+            ],
+            "confidence": 93.4
+          }
+        }
+      ],
+      "file": "949f8dba860b0c36.png",
+      "page": 1,
+      "sha256": "0894d43916b31be9ce1613a5767129a82e3031cd018cd790a96a8815de586863",
+      "elapsed_ms": 993,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003654",
+      "date": "2026-11-16",
+      "po": "005042",
+      "freight_cents": 0,
+      "total_cents": 45386,
+      "lines": [
+        {
+          "sku": "05618",
+          "qty": 4,
+          "unit_cents": 7779,
+          "amount_cents": 31116
+        },
+        {
+          "sku": "05597",
+          "qty": 2,
+          "unit_cents": 7135,
+          "amount_cents": 14270
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "005042",
+          "text": "005042",
+          "box": [
+            988,
+            180,
+            1117,
+            208
+          ],
+          "confidence": 96.6
+        },
+        "date": {
+          "value": "2026-11-16",
+          "text": "2026-11-16",
+          "box": [
+            1022,
+            252,
+            1221,
+            280
+          ],
+          "confidence": 96.1
+        },
+        "invoice": {
+          "value": "003654",
+          "text": "003654",
+          "box": [
+            1064,
+            324,
+            1194,
+            352
+          ],
+          "confidence": 96.8
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            1054,
+            1438,
+            1129,
+            1466
+          ],
+          "confidence": 96.7
+        },
+        "total_cents": {
+          "value": 45386,
+          "text": "453.86",
+          "box": [
+            1018,
+            1515,
+            1137,
+            1543
+          ],
+          "confidence": 96.2
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05618",
+            "text": "05618",
+            "box": [
+              134,
+              673,
+              242,
+              701
+            ],
+            "confidence": 96.5
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              494,
+              673,
+              514,
+              701
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 7779,
+            "text": "77.79",
+            "box": [
+              800,
+              673,
+              895,
+              701
+            ],
+            "confidence": 94.1
+          },
+          "amount_cents": {
+            "value": 31116,
+            "text": "311.16",
+            "box": [
+              1117,
+              673,
+              1235,
+              701
+            ],
+            "confidence": 96.6
+          }
+        },
+        {
+          "sku": {
+            "value": "05597",
+            "text": "05597",
+            "box": [
+              134,
+              791,
+              241,
+              819
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              495,
+              791,
+              513,
+              819
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 7135,
+            "text": "71.35",
+            "box": [
+              800,
+              791,
+              895,
+              819
+            ],
+            "confidence": 95.7
+          },
+          "amount_cents": {
+            "value": 14270,
+            "text": "142.70",
+            "box": [
+              1119,
+              791,
+              1235,
+              819
+            ],
+            "confidence": 95.6
+          }
+        }
+      ],
+      "file": "9607f9135e63c592.png",
+      "page": 1,
+      "sha256": "8e2973b7986db86c457495cc243e59456258e56ad7474a51c0dd902d5d65fbe5",
+      "elapsed_ms": 464,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003709",
+      "date": "2026-11-08",
+      "po": "004387",
+      "freight_cents": 1390,
+      "total_cents": 145222,
+      "lines": [
+        {
+          "sku": "05516",
+          "qty": 10,
+          "unit_cents": 3186,
+          "amount_cents": 31860
+        },
+        {
+          "sku": "06295",
+          "qty": 6,
+          "unit_cents": 3823,
+          "amount_cents": null
+        },
+        {
+          "sku": "07699",
+          "qty": 6,
+          "unit_cents": 14839,
+          "amount_cents": 89034
+        }
+      ],
+      "issues": [
+        "blue_ink_near_value",
+        "unreadable_table_cell",
+        "ocr_disagreement"
+      ],
+      "angle": -0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": [
+        1102,
+        791,
+        1324,
+        830
+      ],
+      "fields": {
+        "po": {
+          "value": "004387",
+          "text": "004387",
+          "box": [
+            990,
+            180,
+            1119,
+            209
+          ],
+          "confidence": 96.4
+        },
+        "date": {
+          "value": "2026-11-08",
+          "text": "2026-11-08",
+          "box": [
+            1023,
+            252,
+            1222,
+            281
+          ],
+          "confidence": 96.0
+        },
+        "invoice": {
+          "value": "003709",
+          "text": "003709",
+          "box": [
+            1065,
+            324,
+            1194,
+            353
+          ],
+          "confidence": 96.3
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1056,
+            1438,
+            1150,
+            1467
+          ],
+          "confidence": 96.8
+        },
+        "total_cents": {
+          "value": 145222,
+          "text": "1452.22",
+          "box": [
+            1020,
+            1515,
+            1157,
+            1544
+          ],
+          "confidence": 95.0
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05516",
+            "text": "05516",
+            "box": [
+              135,
+              672,
+              242,
+              700
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              497,
+              672,
+              536,
+              701
+            ],
+            "confidence": 96.2
+          },
+          "unit_cents": {
+            "value": 3186,
+            "text": "31.86",
+            "box": [
+              800,
+              673,
+              896,
+              701
+            ],
+            "confidence": 96.9
+          },
+          "amount_cents": {
+            "value": 31860,
+            "text": "318.60",
+            "box": [
+              1117,
+              673,
+              1235,
+              702
+            ],
+            "confidence": 96.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06295",
+            "text": "06295",
+            "box": [
+              135,
+              790,
+              241,
+              818
+            ],
+            "confidence": 95.9
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              495,
+              790,
+              514,
+              819
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 3823,
+            "text": "38.23",
+            "box": [
+              800,
+              791,
+              895,
+              819
+            ],
+            "confidence": 96.7
+          },
+          "amount_cents": {
+            "value": null,
+            "text": "2293LI7",
+            "box": [
+              1103,
+              791,
+              1324,
+              830
+            ],
+            "confidence": 10.9
+          }
+        },
+        {
+          "sku": {
+            "value": "07699",
+            "text": "07699",
+            "box": [
+              134,
+              908,
+              241,
+              936
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              495,
+              908,
+              514,
+              937
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 14839,
+            "text": "148.39",
+            "box": [
+              802,
+              909,
+              917,
+              937
+            ],
+            "confidence": 94.7
+          },
+          "amount_cents": {
+            "value": 89034,
+            "text": "890.34",
+            "box": [
+              1117,
+              909,
+              1235,
+              938
+            ],
+            "confidence": 96.8
+          }
+        }
+      ],
+      "file": "9764a6258e61641e.png",
+      "page": 1,
+      "sha256": "dcf3d8f70c4c3ebde342226dd1eef72914ced0ebe78b33c49a9e067ad66a321b",
+      "elapsed_ms": 967,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003816",
+      "date": "2026-11-14",
+      "po": null,
+      "freight_cents": 458,
+      "total_cents": 329891,
+      "lines": [
+        {
+          "sku": "07684",
+          "qty": 12,
+          "unit_cents": 15484,
+          "amount_cents": 185808
+        },
+        {
+          "sku": "06028",
+          "qty": 9,
+          "unit_cents": 7120,
+          "amount_cents": 64793
+        },
+        {
+          "sku": "06785",
+          "qty": 6,
+          "unit_cents": 13140,
+          "amount_cents": 78840
+        }
+      ],
+      "issues": [
+        "unreadable_po",
+        "line_arithmetic",
+        "total_arithmetic",
+        "ocr_disagreement"
+      ],
+      "angle": 0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "003816",
+          "text": "003816",
+          "box": [
+            338,
+            216,
+            478,
+            245
+          ],
+          "confidence": 60.0
+        },
+        "po": {
+          "value": null,
+          "text": "005062",
+          "box": [
+            218,
+            285,
+            358,
+            314
+          ],
+          "confidence": 28.6
+        },
+        "date": {
+          "value": "2026-11-14",
+          "text": "2026-11-14",
+          "box": [
+            267,
+            358,
+            503,
+            387
+          ],
+          "confidence": 95.9
+        },
+        "freight_cents": {
+          "value": 458,
+          "text": "4.58",
+          "box": [
+            1191,
+            1423,
+            1285,
+            1452
+          ],
+          "confidence": 73.6
+        },
+        "total_cents": {
+          "value": 329891,
+          "text": "3298.91",
+          "box": [
+            1146,
+            1500,
+            1308,
+            1529
+          ],
+          "confidence": 96.8
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07684",
+            "text": "07684",
+            "box": [
+              163,
+              620,
+              281,
+              648
+            ],
+            "confidence": 74.4
+          },
+          "qty": {
+            "value": 12,
+            "text": "12",
+            "box": [
+              457,
+              620,
+              499,
+              649
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 15484,
+            "text": "154.84",
+            "box": [
+              808,
+              621,
+              948,
+              649
+            ],
+            "confidence": 91.1
+          },
+          "amount_cents": {
+            "value": 185808,
+            "text": "1858.08",
+            "box": [
+              1156,
+              621,
+              1318,
+              650
+            ],
+            "confidence": 94.1
+          }
+        },
+        {
+          "sku": {
+            "value": "06028",
+            "text": "06028",
+            "box": [
+              163,
+              741,
+              279,
+              769
+            ],
+            "confidence": 85.2
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              455,
+              742,
+              475,
+              770
+            ],
+            "confidence": 94.2
+          },
+          "unit_cents": {
+            "value": 7120,
+            "text": "71.20",
+            "box": [
+              807,
+              742,
+              923,
+              770
+            ],
+            "confidence": 96.2
+          },
+          "amount_cents": {
+            "value": 64793,
+            "text": "647.93",
+            "box": [
+              1155,
+              742,
+              1293,
+              771
+            ],
+            "confidence": 79.7
+          }
+        },
+        {
+          "sku": {
+            "value": "06785",
+            "text": "06785",
+            "box": [
+              163,
+              862,
+              278,
+              890
+            ],
+            "confidence": 86.8
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              862,
+              475,
+              891
+            ],
+            "confidence": 96.3
+          },
+          "unit_cents": {
+            "value": 13140,
+            "text": "131.40",
+            "box": [
+              807,
+              863,
+              946,
+              891
+            ],
+            "confidence": 94.7
+          },
+          "amount_cents": {
+            "value": 78840,
+            "text": "788.40",
+            "box": [
+              1154,
+              863,
+              1294,
+              892
+            ],
+            "confidence": 85.0
+          }
+        }
+      ],
+      "file": "990edbbb12be4e30.png",
+      "page": 1,
+      "sha256": "c0fe388e16bd6a23d64c3729d04382b169049b82e1ede5cccc8b232486425d2b",
+      "elapsed_ms": 982,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "004140",
+      "date": "2026-10-24",
+      "po": "004388",
+      "freight_cents": 825,
+      "total_cents": 129425,
+      "lines": [
+        {
+          "sku": "05443",
+          "qty": 3,
+          "unit_cents": 8476,
+          "amount_cents": 25428
+        },
+        {
+          "sku": "05227",
+          "qty": 11,
+          "unit_cents": 1422,
+          "amount_cents": 15642
+        },
+        {
+          "sku": "07778",
+          "qty": 10,
+          "unit_cents": 8753,
+          "amount_cents": 87530
+        }
+      ],
+      "issues": [],
+      "angle": -0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004388",
+          "text": "004388",
+          "box": [
+            989,
+            180,
+            1118,
+            208
+          ],
+          "confidence": 96.3
+        },
+        "date": {
+          "value": "2026-10-24",
+          "text": "2026-10-24",
+          "box": [
+            1022,
+            252,
+            1221,
+            280
+          ],
+          "confidence": 96.8
+        },
+        "invoice": {
+          "value": "004140",
+          "text": "004140",
+          "box": [
+            1065,
+            324,
+            1194,
+            352
+          ],
+          "confidence": 96.7
+        },
+        "freight_cents": {
+          "value": 825,
+          "text": "8.25",
+          "box": [
+            1055,
+            1438,
+            1128,
+            1466
+          ],
+          "confidence": 96.8
+        },
+        "total_cents": {
+          "value": 129425,
+          "text": "1294.25",
+          "box": [
+            1021,
+            1515,
+            1158,
+            1543
+          ],
+          "confidence": 96.5
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05443",
+            "text": "05443",
+            "box": [
+              134,
+              673,
+              241,
+              701
+            ],
+            "confidence": 95.8
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              495,
+              673,
+              513,
+              701
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 8476,
+            "text": "84.76",
+            "box": [
+              800,
+              673,
+              896,
+              701
+            ],
+            "confidence": 96.7
+          },
+          "amount_cents": {
+            "value": 25428,
+            "text": "254.28",
+            "box": [
+              1117,
+              673,
+              1235,
+              701
+            ],
+            "confidence": 96.6
+          }
+        },
+        {
+          "sku": {
+            "value": "05227",
+            "text": "05227",
+            "box": [
+              134,
+              791,
+              241,
+              819
+            ],
+            "confidence": 96.1
+          },
+          "qty": {
+            "value": 11,
+            "text": "11",
+            "box": [
+              497,
+              791,
+              535,
+              819
+            ],
+            "confidence": 96.3
+          },
+          "unit_cents": {
+            "value": 1422,
+            "text": "14.22",
+            "box": [
+              802,
+              791,
+              895,
+              819
+            ],
+            "confidence": 96.2
+          },
+          "amount_cents": {
+            "value": 15642,
+            "text": "156.42",
+            "box": [
+              1119,
+              791,
+              1234,
+              819
+            ],
+            "confidence": 96.6
+          }
+        },
+        {
+          "sku": {
+            "value": "07778",
+            "text": "07778",
+            "box": [
+              134,
+              909,
+              242,
+              937
+            ],
+            "confidence": 95.5
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              497,
+              909,
+              536,
+              937
+            ],
+            "confidence": 96.7
+          },
+          "unit_cents": {
+            "value": 8753,
+            "text": "87.53",
+            "box": [
+              800,
+              909,
+              895,
+              937
+            ],
+            "confidence": 96.7
+          },
+          "amount_cents": {
+            "value": 87530,
+            "text": "875.30",
+            "box": [
+              1117,
+              909,
+              1235,
+              937
+            ],
+            "confidence": 96.6
+          }
+        }
+      ],
+      "file": "adc95269d5cacd68.png",
+      "page": 1,
+      "sha256": "6ad81b41ee0b6ed43f8f116c621e6fa4cb1e3fde6c11446eb2ff40252ca0aca9",
+      "elapsed_ms": 754,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003853",
+      "date": "2026-10-17",
+      "po": "004888",
+      "freight_cents": 0,
+      "total_cents": 223871,
+      "lines": [
+        {
+          "sku": "07679",
+          "qty": 10,
+          "unit_cents": 10964,
+          "amount_cents": 109640
+        },
+        {
+          "sku": "05967",
+          "qty": 4,
+          "unit_cents": 1479,
+          "amount_cents": 5916
+        },
+        {
+          "sku": "04863",
+          "qty": 5,
+          "unit_cents": 15330,
+          "amount_cents": 76650
+        },
+        {
+          "sku": "08121",
+          "qty": 1,
+          "unit_cents": 5610,
+          "amount_cents": 5610
+        },
+        {
+          "sku": "06370",
+          "qty": 9,
+          "unit_cents": 2895,
+          "amount_cents": 26055
+        }
+      ],
+      "issues": [],
+      "angle": 0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-10-17",
+          "text": "2026-10-17",
+          "box": [
+            622,
+            275,
+            836,
+            306
+          ],
+          "confidence": 96.5
+        },
+        "invoice": {
+          "value": "003853",
+          "text": "003853",
+          "box": [
+            672,
+            348,
+            806,
+            379
+          ],
+          "confidence": 96.5
+        },
+        "po": {
+          "value": "004888",
+          "text": "004888",
+          "box": [
+            586,
+            419,
+            721,
+            450
+          ],
+          "confidence": 96.7
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            304,
+            1505,
+            387,
+            1537
+          ],
+          "confidence": 96.6
+        },
+        "total_cents": {
+          "value": 223871,
+          "text": "2238.71",
+          "box": [
+            267,
+            1582,
+            412,
+            1614
+          ],
+          "confidence": 96.2
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07679",
+            "text": "07679",
+            "box": [
+              130,
+              783,
+              242,
+              814
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 10,
+            "text": "10",
+            "box": [
+              503,
+              784,
+              544,
+              815
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 10964,
+            "text": "109.64",
+            "box": [
+              793,
+              784,
+              919,
+              815
+            ],
+            "confidence": 95.7
+          },
+          "amount_cents": {
+            "value": 109640,
+            "text": "1096.40",
+            "box": [
+              1168,
+              784,
+              1317,
+              816
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "05967",
+            "text": "05967",
+            "box": [
+              130,
+              893,
+              243,
+              924
+            ],
+            "confidence": 95.5
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              894,
+              544,
+              925
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 1479,
+            "text": "14.79",
+            "box": [
+              816,
+              894,
+              918,
+              925
+            ],
+            "confidence": 95.5
+          },
+          "amount_cents": {
+            "value": 5916,
+            "text": "59.16",
+            "box": [
+              1213,
+              895,
+              1316,
+              926
+            ],
+            "confidence": 95.4
+          }
+        },
+        {
+          "sku": {
+            "value": "04863",
+            "text": "04863",
+            "box": [
+              130,
+              1003,
+              241,
+              1034
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              525,
+              1004,
+              543,
+              1035
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 15330,
+            "text": "153.30",
+            "box": [
+              793,
+              1004,
+              919,
+              1035
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 76650,
+            "text": "766.50",
+            "box": [
+              1189,
+              1004,
+              1317,
+              1036
+            ],
+            "confidence": 96.8
+          }
+        },
+        {
+          "sku": {
+            "value": "08121",
+            "text": "08121",
+            "box": [
+              130,
+              1113,
+              236,
+              1144
+            ],
+            "confidence": 96.6
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              526,
+              1114,
+              537,
+              1145
+            ],
+            "confidence": 96.4
+          },
+          "unit_cents": {
+            "value": 5610,
+            "text": "56.10",
+            "box": [
+              815,
+              1114,
+              919,
+              1145
+            ],
+            "confidence": 96.0
+          },
+          "amount_cents": {
+            "value": 5610,
+            "text": "56.10",
+            "box": [
+              1213,
+              1115,
+              1317,
+              1146
+            ],
+            "confidence": 96.2
+          }
+        },
+        {
+          "sku": {
+            "value": "06370",
+            "text": "06370",
+            "box": [
+              130,
+              1223,
+              243,
+              1254
+            ],
+            "confidence": 96.7
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              523,
+              1224,
+              543,
+              1255
+            ],
+            "confidence": 96.8
+          },
+          "unit_cents": {
+            "value": 2895,
+            "text": "28.95",
+            "box": [
+              813,
+              1224,
+              917,
+              1255
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 26055,
+            "text": "260.55",
+            "box": [
+              1188,
+              1225,
+              1315,
+              1256
+            ],
+            "confidence": 96.3
+          }
+        }
+      ],
+      "file": "b6e64873907a6dbb.png",
+      "page": 1,
+      "sha256": "0bbdbe24eb2885debf6f0cc1c47b037184ab5493f9e389741ca5f4cab2da723e",
+      "elapsed_ms": 766,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003861",
+      "date": "2026-11-17",
+      "po": "004527",
+      "freight_cents": 450,
+      "total_cents": 140442,
+      "lines": [
+        {
+          "sku": "05609",
+          "qty": 4,
+          "unit_cents": 9204,
+          "amount_cents": 36816
+        },
+        {
+          "sku": "05986",
+          "qty": 2,
+          "unit_cents": 10551,
+          "amount_cents": 21102
+        },
+        {
+          "sku": "05377",
+          "qty": 1,
+          "unit_cents": 654,
+          "amount_cents": 654
+        },
+        {
+          "sku": "06087",
+          "qty": 6,
+          "unit_cents": 13570,
+          "amount_cents": 81420
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-11-17",
+          "text": "2026-11-17",
+          "box": [
+            621,
+            275,
+            835,
+            306
+          ],
+          "confidence": 96.6
+        },
+        "invoice": {
+          "value": "003861",
+          "text": "003861",
+          "box": [
+            671,
+            348,
+            800,
+            379
+          ],
+          "confidence": 96.4
+        },
+        "po": {
+          "value": "004527",
+          "text": "004527",
+          "box": [
+            585,
+            419,
+            721,
+            450
+          ],
+          "confidence": 96.1
+        },
+        "freight_cents": {
+          "value": 450,
+          "text": "4.50",
+          "box": [
+            304,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.5
+        },
+        "total_cents": {
+          "value": 140442,
+          "text": "1404.42",
+          "box": [
+            271,
+            1583,
+            419,
+            1614
+          ],
+          "confidence": 96.4
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05609",
+            "text": "05609",
+            "box": [
+              130,
+              784,
+              242,
+              815
+            ],
+            "confidence": 96.8
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              522,
+              784,
+              544,
+              815
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 9204,
+            "text": "92.04",
+            "box": [
+              814,
+              784,
+              919,
+              815
+            ],
+            "confidence": 89.4
+          },
+          "amount_cents": {
+            "value": 36816,
+            "text": "368.16",
+            "box": [
+              1190,
+              784,
+              1316,
+              815
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "05986",
+            "text": "05986",
+            "box": [
+              130,
+              894,
+              242,
+              925
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              523,
+              894,
+              543,
+              925
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 10551,
+            "text": "105.51",
+            "box": [
+              793,
+              894,
+              912,
+              925
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": 21102,
+            "text": "211.02",
+            "box": [
+              1188,
+              894,
+              1316,
+              925
+            ],
+            "confidence": 96.1
+          }
+        },
+        {
+          "sku": {
+            "value": "05377",
+            "text": "05377",
+            "box": [
+              130,
+              1004,
+              243,
+              1035
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              526,
+              1004,
+              537,
+              1035
+            ],
+            "confidence": 96.4
+          },
+          "unit_cents": {
+            "value": 654,
+            "text": "6.54",
+            "box": [
+              837,
+              1004,
+              919,
+              1035
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": 654,
+            "text": "6.54",
+            "box": [
+              1235,
+              1004,
+              1317,
+              1035
+            ],
+            "confidence": 96.6
+          }
+        },
+        {
+          "sku": {
+            "value": "06087",
+            "text": "06087",
+            "box": [
+              130,
+              1114,
+              243,
+              1145
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              524,
+              1114,
+              543,
+              1145
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 13570,
+            "text": "135.70",
+            "box": [
+              793,
+              1114,
+              919,
+              1145
+            ],
+            "confidence": 96.6
+          },
+          "amount_cents": {
+            "value": 81420,
+            "text": "814.20",
+            "box": [
+              1189,
+              1114,
+              1317,
+              1145
+            ],
+            "confidence": 96.3
+          }
+        }
+      ],
+      "file": "c7b37d75ed558484.png",
+      "page": 1,
+      "sha256": "6e43c87e9e73c2728d35ff6f37587f05d5770b98ae7b5eee8cef77c2945018f6",
+      "elapsed_ms": 499,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003952",
+      "date": "2026-11-17",
+      "po": "004713",
+      "freight_cents": 0,
+      "total_cents": 77364,
+      "lines": [
+        {
+          "sku": "05522",
+          "qty": 8,
+          "unit_cents": 8659,
+          "amount_cents": 69272
+        },
+        {
+          "sku": "07615",
+          "qty": 1,
+          "unit_cents": 8092,
+          "amount_cents": 8092
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-11-17",
+          "text": "2026-11-17",
+          "box": [
+            621,
+            275,
+            835,
+            306
+          ],
+          "confidence": 96.7
+        },
+        "invoice": {
+          "value": "003952",
+          "text": "003952",
+          "box": [
+            671,
+            348,
+            806,
+            379
+          ],
+          "confidence": 96.5
+        },
+        "po": {
+          "value": "004713",
+          "text": "004713",
+          "box": [
+            585,
+            419,
+            719,
+            450
+          ],
+          "confidence": 96.2
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            305,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.3
+        },
+        "total_cents": {
+          "value": 77364,
+          "text": "773.64",
+          "box": [
+            269,
+            1583,
+            397,
+            1614
+          ],
+          "confidence": 96.7
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05522",
+            "text": "05522",
+            "box": [
+              130,
+              784,
+              242,
+              815
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              524,
+              784,
+              543,
+              815
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 8659,
+            "text": "86.59",
+            "box": [
+              814,
+              784,
+              918,
+              815
+            ],
+            "confidence": 96.1
+          },
+          "amount_cents": {
+            "value": 69272,
+            "text": "692.72",
+            "box": [
+              1189,
+              784,
+              1316,
+              815
+            ],
+            "confidence": 95.6
+          }
+        },
+        {
+          "sku": {
+            "value": "07615",
+            "text": "07615",
+            "box": [
+              130,
+              894,
+              242,
+              925
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              526,
+              894,
+              537,
+              925
+            ],
+            "confidence": 96.1
+          },
+          "unit_cents": {
+            "value": 8092,
+            "text": "80.92",
+            "box": [
+              814,
+              894,
+              918,
+              925
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 8092,
+            "text": "80.92",
+            "box": [
+              1212,
+              894,
+              1316,
+              925
+            ],
+            "confidence": 96.4
+          }
+        }
+      ],
+      "file": "cc10e563169300cd.png",
+      "page": 1,
+      "sha256": "38f36327f57141d6b14c0366fac53d4c217a8dc16f2d05925fbb18acdf6ff9ca",
+      "elapsed_ms": 462,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "004175",
+      "date": "2026-10-12",
+      "po": "004462",
+      "freight_cents": 0,
+      "total_cents": 88316,
+      "lines": [
+        {
+          "sku": "05776",
+          "qty": 4,
+          "unit_cents": 1660,
+          "amount_cents": 6640
+        },
+        {
+          "sku": "05868",
+          "qty": 8,
+          "unit_cents": 4229,
+          "amount_cents": 33832
+        },
+        {
+          "sku": "05764",
+          "qty": 6,
+          "unit_cents": 1147,
+          "amount_cents": 6882
+        },
+        {
+          "sku": "07025",
+          "qty": 4,
+          "unit_cents": 9638,
+          "amount_cents": 38552
+        },
+        {
+          "sku": "06925",
+          "qty": 5,
+          "unit_cents": 482,
+          "amount_cents": 2410
+        }
+      ],
+      "issues": [
+        "ocr_disagreement"
+      ],
+      "angle": 0.5,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 1,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "004175",
+          "text": "004175",
+          "box": [
+            338,
+            216,
+            477,
+            245
+          ],
+          "confidence": 70.1
+        },
+        "po": {
+          "value": "004462",
+          "text": "004462",
+          "box": [
+            218,
+            285,
+            358,
+            314
+          ],
+          "confidence": 54.9
+        },
+        "date": {
+          "value": "2026-10-12",
+          "text": "2026-10-12",
+          "box": [
+            267,
+            358,
+            502,
+            387
+          ],
+          "confidence": 95.9
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            1192,
+            1424,
+            1285,
+            1452
+          ],
+          "confidence": 61.9
+        },
+        "total_cents": {
+          "value": 88316,
+          "text": "883.16",
+          "box": [
+            1145,
+            1500,
+            1284,
+            1529
+          ],
+          "confidence": 96.8
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "05776",
+            "text": "05776",
+            "box": [
+              163,
+              620,
+              280,
+              648
+            ],
+            "confidence": 78.4
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              454,
+              620,
+              477,
+              649
+            ],
+            "confidence": 96.8
+          },
+          "unit_cents": {
+            "value": 1660,
+            "text": "16.60",
+            "box": [
+              808,
+              621,
+              923,
+              649
+            ],
+            "confidence": 92.8
+          },
+          "amount_cents": {
+            "value": 6640,
+            "text": "66.40",
+            "box": [
+              1155,
+              621,
+              1271,
+              650
+            ],
+            "confidence": 90.5
+          }
+        },
+        {
+          "sku": {
+            "value": "05868",
+            "text": "05868",
+            "box": [
+              163,
+              741,
+              279,
+              769
+            ],
+            "confidence": 75.3
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              456,
+              741,
+              475,
+              770
+            ],
+            "confidence": 95.4
+          },
+          "unit_cents": {
+            "value": 4229,
+            "text": "42.29",
+            "box": [
+              805,
+              742,
+              922,
+              770
+            ],
+            "confidence": 95.6
+          },
+          "amount_cents": {
+            "value": 33832,
+            "text": "338.32",
+            "box": [
+              1156,
+              742,
+              1294,
+              771
+            ],
+            "confidence": 96.0
+          }
+        },
+        {
+          "sku": {
+            "value": "05764",
+            "text": "05764",
+            "box": [
+              163,
+              862,
+              280,
+              890
+            ],
+            "confidence": 80.3
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              456,
+              862,
+              475,
+              891
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 1147,
+            "text": "11.47",
+            "box": [
+              807,
+              863,
+              922,
+              891
+            ],
+            "confidence": 95.9
+          },
+          "amount_cents": {
+            "value": 6882,
+            "text": "68.82",
+            "box": [
+              1155,
+              863,
+              1270,
+              892
+            ],
+            "confidence": 95.3
+          }
+        },
+        {
+          "sku": {
+            "value": "07025",
+            "text": "07025",
+            "box": [
+              163,
+              983,
+              278,
+              1011
+            ],
+            "confidence": 77.5
+          },
+          "qty": {
+            "value": 4,
+            "text": "4",
+            "box": [
+              454,
+              983,
+              476,
+              1012
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 9638,
+            "text": "96.38",
+            "box": [
+              806,
+              984,
+              922,
+              1012
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 38552,
+            "text": "385.52",
+            "box": [
+              1155,
+              984,
+              1294,
+              1013
+            ],
+            "confidence": 94.9
+          }
+        },
+        {
+          "sku": {
+            "value": "06925",
+            "text": "06925",
+            "box": [
+              163,
+              1104,
+              278,
+              1132
+            ],
+            "confidence": 83.6
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              456,
+              1104,
+              474,
+              1133
+            ],
+            "confidence": 96.3
+          },
+          "unit_cents": {
+            "value": 482,
+            "text": "4.82",
+            "box": [
+              805,
+              1105,
+              898,
+              1133
+            ],
+            "confidence": 95.7
+          },
+          "amount_cents": {
+            "value": 2410,
+            "text": "24.10",
+            "box": [
+              1155,
+              1105,
+              1270,
+              1134
+            ],
+            "confidence": 94.1
+          }
+        }
+      ],
+      "file": "cc53bb0f1a8b7475.png",
+      "page": 1,
+      "sha256": "3ac2e5c3aafd66ca1ab58c593e033ab0ecd3dc3fcc3b269bfe485586803b103e",
+      "elapsed_ms": 1026,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003772",
+      "date": "2026-11-04",
+      "po": "004580",
+      "freight_cents": 1390,
+      "total_cents": 110609,
+      "lines": [
+        {
+          "sku": "07794",
+          "qty": 8,
+          "unit_cents": 3601,
+          "amount_cents": 28808
+        },
+        {
+          "sku": "06371",
+          "qty": 1,
+          "unit_cents": 4509,
+          "amount_cents": 4509
+        },
+        {
+          "sku": "07598",
+          "qty": 2,
+          "unit_cents": 15141,
+          "amount_cents": 30282
+        },
+        {
+          "sku": "07788",
+          "qty": 6,
+          "unit_cents": 5204,
+          "amount_cents": 31224
+        },
+        {
+          "sku": "05538",
+          "qty": 1,
+          "unit_cents": 14396,
+          "amount_cents": 14396
+        }
+      ],
+      "issues": [],
+      "angle": 0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "004580",
+          "text": "004580",
+          "box": [
+            989,
+            180,
+            1119,
+            209
+          ],
+          "confidence": 96.8
+        },
+        "date": {
+          "value": "2026-11-04",
+          "text": "2026-11-04",
+          "box": [
+            1023,
+            252,
+            1222,
+            281
+          ],
+          "confidence": 96.1
+        },
+        "invoice": {
+          "value": "003772",
+          "text": "003772",
+          "box": [
+            1065,
+            324,
+            1194,
+            353
+          ],
+          "confidence": 96.4
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            1056,
+            1438,
+            1150,
+            1467
+          ],
+          "confidence": 96.4
+        },
+        "total_cents": {
+          "value": 110609,
+          "text": "1106.09",
+          "box": [
+            1020,
+            1515,
+            1157,
+            1544
+          ],
+          "confidence": 96.3
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07794",
+            "text": "07794",
+            "box": [
+              135,
+              672,
+              243,
+              700
+            ],
+            "confidence": 96.1
+          },
+          "qty": {
+            "value": 8,
+            "text": "8",
+            "box": [
+              495,
+              673,
+              514,
+              701
+            ],
+            "confidence": 96.2
+          },
+          "unit_cents": {
+            "value": 3601,
+            "text": "36.01",
+            "box": [
+              800,
+              673,
+              895,
+              701
+            ],
+            "confidence": 96.2
+          },
+          "amount_cents": {
+            "value": 28808,
+            "text": "288.08",
+            "box": [
+              1118,
+              673,
+              1235,
+              702
+            ],
+            "confidence": 96.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06371",
+            "text": "06371",
+            "box": [
+              135,
+              790,
+              241,
+              818
+            ],
+            "confidence": 96.7
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              497,
+              791,
+              513,
+              819
+            ],
+            "confidence": 95.7
+          },
+          "unit_cents": {
+            "value": 4509,
+            "text": "45.09",
+            "box": [
+              799,
+              791,
+              895,
+              819
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": 4509,
+            "text": "45.09",
+            "box": [
+              1116,
+              791,
+              1212,
+              820
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07598",
+            "text": "07598",
+            "box": [
+              134,
+              908,
+              242,
+              936
+            ],
+            "confidence": 95.2
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              495,
+              909,
+              513,
+              937
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 15141,
+            "text": "151.41",
+            "box": [
+              802,
+              909,
+              917,
+              937
+            ],
+            "confidence": 95.0
+          },
+          "amount_cents": {
+            "value": 30282,
+            "text": "302.82",
+            "box": [
+              1117,
+              909,
+              1234,
+              938
+            ],
+            "confidence": 96.5
+          }
+        },
+        {
+          "sku": {
+            "value": "07788",
+            "text": "07788",
+            "box": [
+              134,
+              1026,
+              242,
+              1054
+            ],
+            "confidence": 95.7
+          },
+          "qty": {
+            "value": 6,
+            "text": "6",
+            "box": [
+              495,
+              1027,
+              514,
+              1055
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 5204,
+            "text": "52.04",
+            "box": [
+              800,
+              1027,
+              896,
+              1055
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 31224,
+            "text": "312.24",
+            "box": [
+              1117,
+              1027,
+              1235,
+              1056
+            ],
+            "confidence": 96.4
+          }
+        },
+        {
+          "sku": {
+            "value": "05538",
+            "text": "05538",
+            "box": [
+              134,
+              1144,
+              241,
+              1172
+            ],
+            "confidence": 95.4
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              496,
+              1145,
+              513,
+              1173
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 14396,
+            "text": "143.96",
+            "box": [
+              801,
+              1145,
+              917,
+              1173
+            ],
+            "confidence": 94.8
+          },
+          "amount_cents": {
+            "value": 14396,
+            "text": "143.96",
+            "box": [
+              1118,
+              1145,
+              1234,
+              1174
+            ],
+            "confidence": 93.7
+          }
+        }
+      ],
+      "file": "d1dcad0c45ff6646.png",
+      "page": 1,
+      "sha256": "ce31f372698d11d62fdb874495dc9bdbc1efef7d1e970e42218f0de9d2e2976a",
+      "elapsed_ms": 781,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": null,
+      "date": "2026-11-24",
+      "po": null,
+      "freight_cents": 450,
+      "total_cents": 223681,
+      "lines": [
+        {
+          "sku": "67831",
+          "qty": 3,
+          "unit_cents": 12608,
+          "amount_cents": 37824
+        },
+        {
+          "sku": "67185",
+          "qty": 1,
+          "unit_cents": 10295,
+          "amount_cents": 10295
+        },
+        {
+          "sku": "07989",
+          "qty": 2,
+          "unit_cents": 10886,
+          "amount_cents": 21772
+        },
+        {
+          "sku": "06276",
+          "qty": 11,
+          "unit_cents": 13940,
+          "amount_cents": 153340
+        }
+      ],
+      "issues": [
+        "unreadable_invoice",
+        "unreadable_po",
+        "ocr_disagreement"
+      ],
+      "angle": -0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": null,
+          "text": "003712",
+          "box": [
+            337,
+            217,
+            477,
+            245
+          ],
+          "confidence": 18.5
+        },
+        "po": {
+          "value": null,
+          "text": "",
+          "box": null,
+          "confidence": -1.0
+        },
+        "date": {
+          "value": "2026-11-24",
+          "text": "2026-11-24",
+          "box": [
+            266,
+            359,
+            502,
+            387
+          ],
+          "confidence": 95.3
+        },
+        "freight_cents": {
+          "value": 450,
+          "text": "4.50",
+          "box": [
+            1192,
+            1423,
+            1285,
+            1451
+          ],
+          "confidence": 72.6
+        },
+        "total_cents": {
+          "value": 223681,
+          "text": "2236.81",
+          "box": [
+            1146,
+            1500,
+            1309,
+            1528
+          ],
+          "confidence": 96.6
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "67831",
+            "text": "67831",
+            "box": [
+              163,
+              621,
+              279,
+              649
+            ],
+            "confidence": 70.7
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              456,
+              621,
+              474,
+              649
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 12608,
+            "text": "126.08",
+            "box": [
+              807,
+              621,
+              946,
+              649
+            ],
+            "confidence": 92.8
+          },
+          "amount_cents": {
+            "value": 37824,
+            "text": "378.24",
+            "box": [
+              1155,
+              621,
+              1295,
+              649
+            ],
+            "confidence": 95.2
+          }
+        },
+        {
+          "sku": {
+            "value": "67185",
+            "text": "67185",
+            "box": [
+              163,
+              742,
+              278,
+              770
+            ],
+            "confidence": 50.5
+          },
+          "qty": {
+            "value": 1,
+            "text": "1",
+            "box": [
+              456,
+              742,
+              475,
+              770
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 10295,
+            "text": "102.95",
+            "box": [
+              807,
+              742,
+              945,
+              770
+            ],
+            "confidence": 94.9
+          },
+          "amount_cents": {
+            "value": 10295,
+            "text": "102.95",
+            "box": [
+              1155,
+              742,
+              1293,
+              770
+            ],
+            "confidence": 94.7
+          }
+        },
+        {
+          "sku": {
+            "value": "07989",
+            "text": "07989",
+            "box": [
+              163,
+              863,
+              279,
+              891
+            ],
+            "confidence": 64.5
+          },
+          "qty": {
+            "value": 2,
+            "text": "2",
+            "box": [
+              456,
+              863,
+              475,
+              891
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 10886,
+            "text": "108.86",
+            "box": [
+              807,
+              863,
+              946,
+              891
+            ],
+            "confidence": 81.8
+          },
+          "amount_cents": {
+            "value": 21772,
+            "text": "217.72",
+            "box": [
+              1155,
+              863,
+              1294,
+              891
+            ],
+            "confidence": 94.3
+          }
+        },
+        {
+          "sku": {
+            "value": "06276",
+            "text": "06276",
+            "box": [
+              163,
+              984,
+              279,
+              1012
+            ],
+            "confidence": 84.9
+          },
+          "qty": {
+            "value": 11,
+            "text": "11",
+            "box": [
+              456,
+              984,
+              499,
+              1012
+            ],
+            "confidence": 96.2
+          },
+          "unit_cents": {
+            "value": 13940,
+            "text": "139.40",
+            "box": [
+              807,
+              984,
+              946,
+              1012
+            ],
+            "confidence": 95.0
+          },
+          "amount_cents": {
+            "value": 153340,
+            "text": "1533.40",
+            "box": [
+              1155,
+              984,
+              1318,
+              1012
+            ],
+            "confidence": 94.7
+          }
+        }
+      ],
+      "file": "d8461d51975e7917.png",
+      "page": 1,
+      "sha256": "e0f194048034ffb9b42bc0e463c7b38523f4357fbb3200338484d3cdb69977b9",
+      "elapsed_ms": 1003,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003999",
+      "date": "2026-11-21",
+      "po": "004921",
+      "freight_cents": 1390,
+      "total_cents": 205069,
+      "lines": [
+        {
+          "sku": "07944",
+          "qty": 12,
+          "unit_cents": 8995,
+          "amount_cents": 95739
+        },
+        {
+          "sku": "05437",
+          "qty": 7,
+          "unit_cents": 13677,
+          "amount_cents": 107940
+        }
+      ],
+      "issues": [
+        "line_arithmetic"
+      ],
+      "angle": -0.75,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-11-21",
+          "text": "2026-11-21",
+          "box": [
+            621,
+            275,
+            828,
+            306
+          ],
+          "confidence": 96.5
+        },
+        "invoice": {
+          "value": "003999",
+          "text": "003999",
+          "box": [
+            671,
+            348,
+            806,
+            379
+          ],
+          "confidence": 96.9
+        },
+        "po": {
+          "value": "004921",
+          "text": "004921",
+          "box": [
+            585,
+            419,
+            714,
+            450
+          ],
+          "confidence": 96.4
+        },
+        "freight_cents": {
+          "value": 1390,
+          "text": "13.90",
+          "box": [
+            308,
+            1506,
+            411,
+            1537
+          ],
+          "confidence": 96.2
+        },
+        "total_cents": {
+          "value": 205069,
+          "text": "2050.69",
+          "box": [
+            268,
+            1583,
+            419,
+            1614
+          ],
+          "confidence": 96.2
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "07944",
+            "text": "07944",
+            "box": [
+              130,
+              784,
+              243,
+              815
+            ],
+            "confidence": 96.2
+          },
+          "qty": {
+            "value": 12,
+            "text": "12",
+            "box": [
+              503,
+              784,
+              543,
+              815
+            ],
+            "confidence": 97.0
+          },
+          "unit_cents": {
+            "value": 8995,
+            "text": "89.95",
+            "box": [
+              814,
+              784,
+              918,
+              815
+            ],
+            "confidence": 93.3
+          },
+          "amount_cents": {
+            "value": 95739,
+            "text": "957.39",
+            "box": [
+              1189,
+              784,
+              1316,
+              815
+            ],
+            "confidence": 95.8
+          }
+        },
+        {
+          "sku": {
+            "value": "05437",
+            "text": "05437",
+            "box": [
+              130,
+              894,
+              243,
+              925
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": 7,
+            "text": "7",
+            "box": [
+              524,
+              894,
+              544,
+              925
+            ],
+            "confidence": 96.8
+          },
+          "unit_cents": {
+            "value": 13677,
+            "text": "136.77",
+            "box": [
+              793,
+              894,
+              919,
+              925
+            ],
+            "confidence": 96.5
+          },
+          "amount_cents": {
+            "value": 107940,
+            "text": "1079.40",
+            "box": [
+              1168,
+              894,
+              1317,
+              925
+            ],
+            "confidence": 96.6
+          }
+        }
+      ],
+      "file": "dd11545b10b3ef59.png",
+      "page": 1,
+      "sha256": "69c8aad92ddaac872bb0178cb416db827e4987fc22a2fbeef64880ba908661dc",
+      "elapsed_ms": 705,
+      "status": "HOLD"
+    },
+    {
+      "invoice": null,
+      "date": "2026-10-16",
+      "po": "005184",
+      "freight_cents": null,
+      "total_cents": -107874,
+      "lines": [
+        {
+          "sku": "08010",
+          "qty": -10,
+          "unit_cents": 2741,
+          "amount_cents": -27410
+        },
+        {
+          "sku": "06707",
+          "qty": -4,
+          "unit_cents": 6733,
+          "amount_cents": -26932
+        },
+        {
+          "sku": "07230",
+          "qty": -6,
+          "unit_cents": 8922,
+          "amount_cents": -53532
+        }
+      ],
+      "issues": [
+        "unreadable_invoice",
+        "unreadable_freight_cents",
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 0,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": null,
+          "text": "903505",
+          "box": [
+            337,
+            217,
+            476,
+            245
+          ],
+          "confidence": 0.0
+        },
+        "po": {
+          "value": "005184",
+          "text": "005184",
+          "box": [
+            217,
+            286,
+            358,
+            314
+          ],
+          "confidence": 60.3
+        },
+        "date": {
+          "value": "2026-10-16",
+          "text": "2026-10-16",
+          "box": [
+            266,
+            359,
+            501,
+            387
+          ],
+          "confidence": 89.8
+        },
+        "freight_cents": {
+          "value": null,
+          "text": "0.00",
+          "box": [
+            1193,
+            1423,
+            1285,
+            1451
+          ],
+          "confidence": 0.0
+        },
+        "total_cents": {
+          "value": -107874,
+          "text": "-1078.74",
+          "box": [
+            1149,
+            1500,
+            1334,
+            1528
+          ],
+          "confidence": 90.1
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "08010",
+            "text": "08010",
+            "box": [
+              163,
+              621,
+              279,
+              649
+            ],
+            "confidence": 89.5
+          },
+          "qty": {
+            "value": -10,
+            "text": "-10",
+            "box": [
+              459,
+              621,
+              523,
+              649
+            ],
+            "confidence": 77.3
+          },
+          "unit_cents": {
+            "value": 2741,
+            "text": "27.41",
+            "box": [
+              807,
+              621,
+              921,
+              649
+            ],
+            "confidence": 93.6
+          },
+          "amount_cents": {
+            "value": -27410,
+            "text": "-274.10",
+            "box": [
+              1158,
+              621,
+              1318,
+              649
+            ],
+            "confidence": 66.1
+          }
+        },
+        {
+          "sku": {
+            "value": "06707",
+            "text": "06707",
+            "box": [
+              163,
+              742,
+              279,
+              770
+            ],
+            "confidence": 90.3
+          },
+          "qty": {
+            "value": -4,
+            "text": "-4",
+            "box": [
+              459,
+              742,
+              500,
+              770
+            ],
+            "confidence": 92.4
+          },
+          "unit_cents": {
+            "value": 6733,
+            "text": "67.33",
+            "box": [
+              807,
+              742,
+              921,
+              770
+            ],
+            "confidence": 95.4
+          },
+          "amount_cents": {
+            "value": -26932,
+            "text": "-269.32",
+            "box": [
+              1158,
+              742,
+              1318,
+              770
+            ],
+            "confidence": 90.9
+          }
+        },
+        {
+          "sku": {
+            "value": "07230",
+            "text": "07230",
+            "box": [
+              163,
+              863,
+              279,
+              891
+            ],
+            "confidence": 85.5
+          },
+          "qty": {
+            "value": -6,
+            "text": "-6",
+            "box": [
+              459,
+              863,
+              499,
+              891
+            ],
+            "confidence": 92.6
+          },
+          "unit_cents": {
+            "value": 8922,
+            "text": "89.22",
+            "box": [
+              807,
+              863,
+              922,
+              891
+            ],
+            "confidence": 95.9
+          },
+          "amount_cents": {
+            "value": -53532,
+            "text": "-535.32",
+            "box": [
+              1158,
+              863,
+              1318,
+              891
+            ],
+            "confidence": 91.0
+          }
+        }
+      ],
+      "file": "e0b0b66ee1cce902.png",
+      "page": 1,
+      "sha256": "d1bc9e538b816a2676bb6cebf763f9415d69ad7111e8e8c4550410f7224732b8",
+      "elapsed_ms": 670,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003433",
+      "date": "2026-11-04",
+      "po": "005113",
+      "freight_cents": 825,
+      "total_cents": 85921,
+      "lines": [
+        {
+          "sku": "06338",
+          "qty": 5,
+          "unit_cents": 3908,
+          "amount_cents": 19540
+        },
+        {
+          "sku": "06129",
+          "qty": 9,
+          "unit_cents": 7284,
+          "amount_cents": 65556
+        }
+      ],
+      "issues": [
+        "ocr_disagreement"
+      ],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 1,
+      "reads": 4,
+      "ink_box": null,
+      "fields": {
+        "invoice": {
+          "value": "003433",
+          "text": "003433",
+          "box": [
+            337,
+            217,
+            476,
+            245
+          ],
+          "confidence": 73.3
+        },
+        "po": {
+          "value": "005113",
+          "text": "005113",
+          "box": [
+            217,
+            286,
+            356,
+            314
+          ],
+          "confidence": 51.1
+        },
+        "date": {
+          "value": "2026-11-04",
+          "text": "2026-11-04",
+          "box": [
+            266,
+            359,
+            502,
+            387
+          ],
+          "confidence": 90.5
+        },
+        "freight_cents": {
+          "value": 825,
+          "text": "8.25",
+          "box": [
+            1193,
+            1423,
+            1284,
+            1451
+          ],
+          "confidence": 96.4
+        },
+        "total_cents": {
+          "value": 85921,
+          "text": "859.21",
+          "box": [
+            1145,
+            1500,
+            1285,
+            1528
+          ],
+          "confidence": 96.3
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "06338",
+            "text": "06338",
+            "box": [
+              163,
+              621,
+              279,
+              649
+            ],
+            "confidence": 91.9
+          },
+          "qty": {
+            "value": 5,
+            "text": "5",
+            "box": [
+              457,
+              621,
+              474,
+              649
+            ],
+            "confidence": 96.3
+          },
+          "unit_cents": {
+            "value": 3908,
+            "text": "39.08",
+            "box": [
+              807,
+              621,
+              922,
+              649
+            ],
+            "confidence": 95.9
+          },
+          "amount_cents": {
+            "value": 19540,
+            "text": "195.40",
+            "box": [
+              1155,
+              621,
+              1294,
+              649
+            ],
+            "confidence": 93.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06129",
+            "text": "06129",
+            "box": [
+              163,
+              742,
+              279,
+              770
+            ],
+            "confidence": 84.8
+          },
+          "qty": {
+            "value": 9,
+            "text": "9",
+            "box": [
+              455,
+              742,
+              475,
+              770
+            ],
+            "confidence": 96.6
+          },
+          "unit_cents": {
+            "value": 7284,
+            "text": "72.84",
+            "box": [
+              806,
+              742,
+              923,
+              770
+            ],
+            "confidence": 92.5
+          },
+          "amount_cents": {
+            "value": 65556,
+            "text": "655.56",
+            "box": [
+              1155,
+              742,
+              1294,
+              770
+            ],
+            "confidence": 96.2
+          }
+        }
+      ],
+      "file": "e25cd887fc7d4f66.png",
+      "page": 1,
+      "sha256": "6e18372a0c04315c0e74d19055a1293b4e735600ff9a076e9192a54dfaab52c5",
+      "elapsed_ms": 625,
+      "status": "HOLD"
+    },
+    {
+      "invoice": "003512",
+      "date": "2026-10-10",
+      "po": "005196",
+      "freight_cents": 0,
+      "total_cents": -260891,
+      "lines": [
+        {
+          "sku": "04997",
+          "qty": -10,
+          "unit_cents": 5441,
+          "amount_cents": -54410
+        },
+        {
+          "sku": "06498",
+          "qty": -10,
+          "unit_cents": 1011,
+          "amount_cents": -10110
+        },
+        {
+          "sku": "06159",
+          "qty": -7,
+          "unit_cents": 11657,
+          "amount_cents": -81599
+        },
+        {
+          "sku": "07840",
+          "qty": -6,
+          "unit_cents": 15254,
+          "amount_cents": -91524
+        },
+        {
+          "sku": "06758",
+          "qty": -8,
+          "unit_cents": 2906,
+          "amount_cents": -23248
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 2,
+      "ink_box": null,
+      "fields": {
+        "date": {
+          "value": "2026-10-10",
+          "text": "2026-10-10",
+          "box": [
+            623,
+            275,
+            835,
+            306
+          ],
+          "confidence": 95.4
+        },
+        "invoice": {
+          "value": "003512",
+          "text": "003512",
+          "box": [
+            671,
+            348,
+            806,
+            379
+          ],
+          "confidence": 96.4
+        },
+        "po": {
+          "value": "005196",
+          "text": "005196",
+          "box": [
+            590,
+            419,
+            720,
+            450
+          ],
+          "confidence": 95.5
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            305,
+            1506,
+            388,
+            1537
+          ],
+          "confidence": 96.5
+        },
+        "total_cents": {
+          "value": -260891,
+          "text": "-2608.91",
+          "box": [
+            270,
+            1583,
+            429,
+            1614
+          ],
+          "confidence": 91.9
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "04997",
+            "text": "04997",
+            "box": [
+              130,
+              784,
+              243,
+              815
+            ],
+            "confidence": 96.9
+          },
+          "qty": {
+            "value": -10,
+            "text": "-10",
+            "box": [
+              486,
+              784,
+              544,
+              815
+            ],
+            "confidence": 92.9
+          },
+          "unit_cents": {
+            "value": 5441,
+            "text": "54.41",
+            "box": [
+              815,
+              784,
+              912,
+              815
+            ],
+            "confidence": 93.5
+          },
+          "amount_cents": {
+            "value": -54410,
+            "text": "-544.10",
+            "box": [
+              1174,
+              784,
+              1317,
+              815
+            ],
+            "confidence": 89.8
+          }
+        },
+        {
+          "sku": {
+            "value": "06498",
+            "text": "06498",
+            "box": [
+              130,
+              894,
+              242,
+              925
+            ],
+            "confidence": 96.8
+          },
+          "qty": {
+            "value": -10,
+            "text": "-10",
+            "box": [
+              486,
+              894,
+              544,
+              925
+            ],
+            "confidence": 92.9
+          },
+          "unit_cents": {
+            "value": 1011,
+            "text": "10.11",
+            "box": [
+              816,
+              894,
+              912,
+              925
+            ],
+            "confidence": 94.6
+          },
+          "amount_cents": {
+            "value": -10110,
+            "text": "-101.10",
+            "box": [
+              1174,
+              894,
+              1317,
+              925
+            ],
+            "confidence": 91.3
+          }
+        },
+        {
+          "sku": {
+            "value": "06159",
+            "text": "06159",
+            "box": [
+              130,
+              1004,
+              242,
+              1035
+            ],
+            "confidence": 96.4
+          },
+          "qty": {
+            "value": -7,
+            "text": "-7",
+            "box": [
+              509,
+              1004,
+              544,
+              1035
+            ],
+            "confidence": 90.6
+          },
+          "unit_cents": {
+            "value": 11657,
+            "text": "116.57",
+            "box": [
+              793,
+              1004,
+              919,
+              1035
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": -81599,
+            "text": "-815.99",
+            "box": [
+              1174,
+              1004,
+              1316,
+              1035
+            ],
+            "confidence": 86.1
+          }
+        },
+        {
+          "sku": {
+            "value": "07840",
+            "text": "07840",
+            "box": [
+              130,
+              1114,
+              243,
+              1145
+            ],
+            "confidence": 96.7
+          },
+          "qty": {
+            "value": -6,
+            "text": "-6",
+            "box": [
+              509,
+              1114,
+              543,
+              1145
+            ],
+            "confidence": 91.7
+          },
+          "unit_cents": {
+            "value": 15254,
+            "text": "152.54",
+            "box": [
+              793,
+              1114,
+              919,
+              1145
+            ],
+            "confidence": 95.4
+          },
+          "amount_cents": {
+            "value": -91524,
+            "text": "-915.24",
+            "box": [
+              1174,
+              1114,
+              1317,
+              1145
+            ],
+            "confidence": 92.1
+          }
+        },
+        {
+          "sku": {
+            "value": "06758",
+            "text": "06758",
+            "box": [
+              130,
+              1224,
+              242,
+              1255
+            ],
+            "confidence": 96.1
+          },
+          "qty": {
+            "value": -8,
+            "text": "-8",
+            "box": [
+              509,
+              1224,
+              543,
+              1255
+            ],
+            "confidence": 83.6
+          },
+          "unit_cents": {
+            "value": 2906,
+            "text": "29.06",
+            "box": [
+              813,
+              1224,
+              918,
+              1255
+            ],
+            "confidence": 96.7
+          },
+          "amount_cents": {
+            "value": -23248,
+            "text": "-232.48",
+            "box": [
+              1174,
+              1224,
+              1316,
+              1255
+            ],
+            "confidence": 88.6
+          }
+        }
+      ],
+      "file": "f90eb2917e593f92.png",
+      "page": 1,
+      "sha256": "ee764d97e6bf5e63c79d1a9aa94efa3db94a0b294967b2d1253f92566cfa3cb8",
+      "elapsed_ms": 356,
+      "status": "CLEAR"
+    },
+    {
+      "invoice": "003638",
+      "date": "2026-10-02",
+      "po": "005078",
+      "freight_cents": 0,
+      "total_cents": 100866,
+      "lines": [
+        {
+          "sku": "08181",
+          "qty": 11,
+          "unit_cents": 5727,
+          "amount_cents": 62997
+        },
+        {
+          "sku": "05767",
+          "qty": 3,
+          "unit_cents": 3674,
+          "amount_cents": 11022
+        },
+        {
+          "sku": "06068",
+          "qty": 3,
+          "unit_cents": 8949,
+          "amount_cents": 26847
+        }
+      ],
+      "issues": [],
+      "angle": 0.0,
+      "pixel_size": [
+        1500,
+        1900
+      ],
+      "matching_reads": 2,
+      "reads": 3,
+      "ink_box": null,
+      "fields": {
+        "po": {
+          "value": "005078",
+          "text": "005078",
+          "box": [
+            988,
+            180,
+            1118,
+            208
+          ],
+          "confidence": 96.4
+        },
+        "date": {
+          "value": "2026-10-02",
+          "text": "2026-10-02",
+          "box": [
+            1022,
+            252,
+            1220,
+            280
+          ],
+          "confidence": 95.9
+        },
+        "invoice": {
+          "value": "003638",
+          "text": "003638",
+          "box": [
+            1064,
+            324,
+            1194,
+            352
+          ],
+          "confidence": 96.7
+        },
+        "freight_cents": {
+          "value": 0,
+          "text": "0.00",
+          "box": [
+            1054,
+            1438,
+            1129,
+            1466
+          ],
+          "confidence": 96.8
+        },
+        "total_cents": {
+          "value": 100866,
+          "text": "1008.66",
+          "box": [
+            1021,
+            1515,
+            1159,
+            1543
+          ],
+          "confidence": 95.8
+        }
+      },
+      "cells": [
+        {
+          "sku": {
+            "value": "08181",
+            "text": "08181",
+            "box": [
+              134,
+              673,
+              241,
+              701
+            ],
+            "confidence": 96.0
+          },
+          "qty": {
+            "value": 11,
+            "text": "11",
+            "box": [
+              497,
+              673,
+              535,
+              701
+            ],
+            "confidence": 95.8
+          },
+          "unit_cents": {
+            "value": 5727,
+            "text": "57.27",
+            "box": [
+              800,
+              673,
+              895,
+              701
+            ],
+            "confidence": 96.3
+          },
+          "amount_cents": {
+            "value": 62997,
+            "text": "629.97",
+            "box": [
+              1117,
+              673,
+              1234,
+              701
+            ],
+            "confidence": 96.6
+          }
+        },
+        {
+          "sku": {
+            "value": "05767",
+            "text": "05767",
+            "box": [
+              134,
+              791,
+              241,
+              819
+            ],
+            "confidence": 96.3
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              495,
+              791,
+              513,
+              819
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 3674,
+            "text": "36.74",
+            "box": [
+              800,
+              791,
+              896,
+              819
+            ],
+            "confidence": 96.8
+          },
+          "amount_cents": {
+            "value": 11022,
+            "text": "110.22",
+            "box": [
+              1119,
+              791,
+              1234,
+              819
+            ],
+            "confidence": 96.7
+          }
+        },
+        {
+          "sku": {
+            "value": "06068",
+            "text": "06068",
+            "box": [
+              134,
+              909,
+              242,
+              937
+            ],
+            "confidence": 96.5
+          },
+          "qty": {
+            "value": 3,
+            "text": "3",
+            "box": [
+              495,
+              909,
+              513,
+              937
+            ],
+            "confidence": 96.9
+          },
+          "unit_cents": {
+            "value": 8949,
+            "text": "89.49",
+            "box": [
+              800,
+              909,
+              895,
+              937
+            ],
+            "confidence": 96.4
+          },
+          "amount_cents": {
+            "value": 26847,
+            "text": "268.47",
+            "box": [
+              1117,
+              909,
+              1234,
+              937
+            ],
+            "confidence": 96.4
+          }
+        }
+      ],
+      "file": "fe59204cfd6fcfd8.png",
+      "page": 1,
+      "sha256": "cb8ce4fed0a29217772d583141e4fedf871169bc9a7b95772dae3c9dd08e1374",
+      "elapsed_ms": 487,
+      "status": "CLEAR"
+    }
+  ]
+}
