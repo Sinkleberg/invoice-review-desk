@@ -1,5 +1,7 @@
 # Invoice review desk
 
+![Invoice OCR checked 30 fictional scans. All 21 eligible invoices cleared and nine exceptions went to review.](evidence/cover.png)
+
 [Open the offline review desk](index.html) · [Download the workbook](evidence/invoice-review.xlsx) · [View the report image](evidence/review-desk.png)
 
 ![Invoice review showing a marked amount, review decision and test outcomes](evidence/review-desk.png)
